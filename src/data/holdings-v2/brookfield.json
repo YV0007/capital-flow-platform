@@ -3,7 +3,7 @@
   "name": "Brookfield",
   "ticker": "BN / BAM",
   "type": "asset manager",
-  "asOf": "23.11.2026",
+  "asOf": "30.11.2026",
   "tagline": "BN — материнская холдинговая компания: доля в BAM плюс накопленная прибыль фондов дают ~59% стоимости активов; рынок держит её с ~35% дисконтом к оценке менеджмента ($66.37 vs ~$43).",
   "about": "Глобальный alt-asset manager: ~$1 трлн под управлением + реальные активы на $175 млрд на балансе.",
   "summary": "Brookfield Corporation (BN) — крупнейший в мире владелец реальной инфраструктуры. Управляет ~$1 трлн через фонды и владеет активами на $175 млрд: электростанции, порты, дата-центры, недвижимость, трубопроводы. 250 000 сотрудников управляют активами напрямую — это оператор, не просто фонд. Комиссии $3.1 млрд/год (+18%). Главные ставки: AI-инфраструктура ($200 млрд pipeline), ядерная энергия (Westinghouse), частный кредит (Oaktree). Торгуется с ~35% дисконтом к оценке менеджмента.",
@@ -3290,6 +3290,20 @@
     }
   ],
   "news": [
+    {
+      "date": "27.11.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Brookfield Renewable снизила порог голосования; дистрибуция $0,392 на пай",
+        "en": "Brookfield Renewable eases simplification vote threshold; $0.392 distribution"
+      },
+      "text": {
+        "ru": "27 ноября Brookfield Renewable Partners (BEP) изменила план реорганизации (plan of arrangement) по упрощению корпоративной структуры: теперь для одобрения достаточно двух третей фактически поданных голосов пайщиков, а не двух третей всех выпущенных паёв. К этому моменту было подано около 62% паёв, из них 99,7% — за; отдельное голосование по поправкам к соглашению о партнёрстве (limited partnership agreement) отменено. Срок подачи доверенностей продлён до 7 декабря, виртуальное собрание пайщиков назначено на 9 декабря, завершение ожидается до конца 2026 года. Квартальная дистрибуция (distribution) за IV квартал объявлена в размере $0,392 на пай LP с выплатой 21 декабря 2026 года по реестру на 8 декабря.",
+        "en": "On 27 November Brookfield Renewable Partners amended the plan of arrangement for its corporate simplification: approval now requires two-thirds of the votes actually cast by unitholders rather than two-thirds of all outstanding units. About 62% of units had been voted by that point, 99.7% of them in favour, and the separate vote on amendments to the BEP limited partnership agreement has been dropped. The proxy deadline moves to 7 December and the virtual unitholders' meeting to 9 December, with completion still expected by the end of 2026. BEP also declared a fourth-quarter distribution of $0.392 per LP unit, payable 21 December 2026 to holders of record on 8 December."
+      },
+      "url": "https://bep.brookfield.com/press-releases/bep/brookfield-renewable-provides-update-simplification-and-declares-quarterly",
+      "image": null
+    },
     {
       "date": "23.11.2026",
       "type": "news",

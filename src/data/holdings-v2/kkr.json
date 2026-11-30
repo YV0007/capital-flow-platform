@@ -3,7 +3,7 @@
   "name": "KKR & Co",
   "ticker": "KKR",
   "type": "asset manager",
-  "asOf": "23.11.2026",
+  "asOf": "30.11.2026",
   "tagline": "Глобальный alternative asset manager (AUM $757.9B): комиссионная база растёт (FRE +14% LTM, margin 69%), но ANI вырос лишь +5% из-за переноса монетизаций — это проблема тайминга окна выходов, не базы; акция −41% от пика, оба Co-CEO докупали на просадке.",
   "kpis": [
     {
@@ -2618,6 +2618,34 @@
     ]
   },
   "news": [
+    {
+      "date": "30.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "KKR станет контролирующим акционером Logoplaste, OTPP выходит",
+        "en": "KKR to become majority shareholder of Logoplaste as OTPP exits"
+      },
+      "text": {
+        "ru": "KKR подписала окончательное соглашение (definitive agreement) о приобретении контрольного пакета португальской Logoplaste — производителя жёсткой пластиковой упаковки, основанного в 1976 году и работающего примерно на 70 производственных площадках в 15 странах. Ontario Teachers' Pension Plan выходит из капитала после пятилетнего партнёрства, а Nikky Investments — структура основателей Филипе де Боттона и Алешандре Релваша — реинвестирует вместе с KKR. Инвестиция осуществляется через инфраструктурные фонды KKR: эта стратегия работает с 2008 года и управляет активами (AUM) около $119 млрд. Сумма сделки не раскрыта, закрытие зависит от регуляторных одобрений.",
+        "en": "KKR has signed a definitive agreement to become the majority shareholder of Logoplaste, the Portuguese rigid plastic packaging maker founded in 1976 that runs about 70 production sites across 15 countries. Ontario Teachers' Pension Plan is exiting after a five-year partnership, while Nikky Investments, the vehicle of founders Filipe de Botton and Alexandre Relvas, will reinvest alongside KKR. The investment is being made through KKR's infrastructure vehicles, a strategy established in 2008 with roughly $119bn of infrastructure assets under management. No price was disclosed and completion is subject to regulatory approvals."
+      },
+      "url": "https://www.stocktitan.net/news/KKR/kkr-invests-in-logoplaste-to-support-continued-global-42yp3c44u9yl.html",
+      "image": null
+    },
+    {
+      "date": "24.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "KKR закрыла продажу CIRCOR Aerospace за $2,55 млрд",
+        "en": "KKR completes $2.55bn sale of CIRCOR Aerospace to Parker Hannifin"
+      },
+      "text": {
+        "ru": "KKR завершила продажу подразделения CIRCOR Aerospace корпорации Parker Hannifin (NYSE: PH) за $2,55 млрд. Всю CIRCOR фонд купил в 2023 году за $1,8 млрд через North America Fund XIII и сохраняет за собой промышленное и военно-морское направления регулирующей арматуры (flow control). Партнёр KKR Джош Вайзенбек, возглавляющий промышленную команду фирмы, отметил, что в CIRCOR была выстроена настоящая культура совладения (ownership culture).",
+        "en": "KKR has completed the sale of CIRCOR Aerospace to Parker Hannifin (NYSE: PH) for $2.55bn. KKR acquired all of CIRCOR in 2023 for $1.8bn through its North America Fund XIII and retains CIRCOR's industrial and naval flow control businesses. Josh Weisenbeck, the KKR partner who leads its industrials team, said CIRCOR had built a true ownership culture."
+      },
+      "url": "https://media.kkr.com/news-details/?news_id=ff6a07fa-b36f-46ee-bb60-f56fdaa8300c",
+      "image": null
+    },
     {
       "date": "19.11.2026",
       "type": "announcement",

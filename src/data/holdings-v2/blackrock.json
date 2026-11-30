@@ -3,7 +3,7 @@
   "name": "BlackRock",
   "ticker": "BLK",
   "type": "asset manager",
-  "asOf": "23.11.2026",
+  "asOf": "30.11.2026",
   "tagline": "BlackRock — крупнейший в мире asset manager ($13.89 трлн AUM): доход — комиссии с управляемых активов, экономику делают iShares ETF (44% base fees) и высокомаржинальные private markets после GIP/HPS/Preqin. Решение hold/add/cut держится на конверсии рекордных притоков ($744 млрд LTM) в base/performance fees при as-adjusted марже >45%; акция при этом у 52-недельного минимума и ниже исторической forward P/E.",
   "kpis": [
     {
@@ -2689,6 +2689,20 @@
     ]
   },
   "news": [
+    {
+      "date": "26.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "Биткоин-ETF: рекордный отток $5,39 млрд за ноябрь, лидирует IBIT",
+        "en": "Bitcoin ETFs post a record $5.39bn November outflow, led by IBIT"
+      },
+      "text": {
+        "ru": "По данным SoSoValue на 25 ноября, из американских спотовых биткоин-ETF за ноябрь выведено около $5,39 млрд — худший месяц с момента запуска этих фондов. Основной источник оттока — iShares Bitcoin Trust (IBIT) компании BlackRock: 25 ноября из него ушло $329,7 млн при общем чистом оттоке (net outflows) по категории $453,1 млн за тот день. Биткоин торговался около $60 525 после просадки до примерно $57 300 днём ранее.",
+        "en": "US spot bitcoin ETFs have shed roughly $5.39 billion in November, their worst month since launch, according to SoSoValue data as of 25 November. BlackRock's iShares Bitcoin Trust (IBIT) is the main source of the redemptions: it lost $329.7 million on 25 November, out of $453.1 million in net outflows across the category that day. Bitcoin traded around $60,525, having dipped to about $57,300 the previous day."
+      },
+      "url": "https://www.theblock.co/news/markets/2026-11-26-spot-bitcoin-etfs-worst-month-november-446814",
+      "image": null
+    },
     {
       "date": "18.11.2026",
       "type": "news",

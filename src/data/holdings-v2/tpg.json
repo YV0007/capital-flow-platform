@@ -3,7 +3,7 @@
   "name": "TPG Inc",
   "ticker": "TPG",
   "type": "asset manager",
-  "asOf": "23.11.2026",
+  "asOf": "30.11.2026",
   "tagline": "> Публичный alternative asset manager с $306.2B AUM (31.03.2026); доход всё больше опирается на предсказуемые management fees — LTM FRE впервые перешёл $1B при FRE margin 44% за квартал. Решение по позиции опирается на устойчивость fee-базы в Credit ($95.2B, +30% г/г), исполнение fundraise-таргета >$50B/2026 и переход на нового CFO в момент жёсткого guidance.",
   "kpis": [
     {
@@ -2325,6 +2325,20 @@
     }
   ],
   "news": [
+    {
+      "date": "26.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "Совет Lotte Rental поддержал выкуп TPG по 59 000 вон за акцию",
+        "en": "Lotte Rental board backs TPG's KRW 59,000-per-share tender offer"
+      },
+      "text": {
+        "ru": "26 ноября совет директоров Lotte Rental подал в Комиссию по финансовым услугам Кореи заключение в поддержку публичного предложения о выкупе (tender offer) от Lexicon Korea Holdco — компании специального назначения (SPV), созданной TPG для сделки. Специальный комитет из трёх независимых директоров с внешними юридическими и финансовыми консультантами (оценку выполнила Hanul Accounting) признал цену 59 000 вон за акцию справедливой: она выше верхних границ рыночной оценки (29 738–52 900 вон), относительной оценки (31 641–52 225 вон) и доходной оценки по методу дисконтированных денежных потоков (DCF, 18 953–57 320 вон), а также стоимости чистых активов 41 800 вон. Выкуп охватывает 14 097 325 акций, или 38,83% от 36 309 388 выпущенных акций, по той же номинальной цене, по которой TPG 30 октября приобрела 61,17% у прежнего контролирующего акционера; приём заявок идёт до 3 декабря, расчёты — 7 декабря, цель — полный выкуп и добровольный делистинг. По самому решению подавать акции совет занял нейтральную позицию, оставив его на усмотрение каждого акционера.",
+        "en": "On 26 November Lotte Rental's board filed a statement of opinion with Korea's Financial Services Commission supporting the tender offer from Lexicon Korea Holdco, the special purpose vehicle TPG set up for the deal. A special committee of three independent directors, advised by outside legal and financial advisers with a valuation by Hanul Accounting, judged the KRW 59,000 per share price fair: it exceeds the top of the market value range (KRW 29,738–52,900), the relative value range (KRW 31,641–52,225) and the DCF-based income value range (KRW 18,953–57,320), as well as net asset value of KRW 41,800. The offer covers 14,097,325 shares, or 38.83% of the 36,309,388 shares outstanding, at the same nominal price TPG paid on 30 October for the 61.17% stake bought from the former controlling shareholder; it runs to 3 December with settlement on 7 December, and is aimed at full ownership and a voluntary delisting. On whether to tender the board took a neutral stance, leaving the decision to each shareholder."
+      },
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000897",
+      "image": null
+    },
     {
       "date": "23.11.2026",
       "type": "news",

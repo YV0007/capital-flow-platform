@@ -3,7 +3,7 @@
   "name": "Berkshire Hathaway",
   "ticker": "BRK.A / BRK.B",
   "type": "true holdco",
-  "asOf": "23.11.2026",
+  "asOf": "30.11.2026",
   "tagline": "Berkshire оценён близко к собственной исторической норме (P/B ~1.45x против 10-летней медианы ~1.42x) при рекордном кэше $373.5 млрд и символическом buyback $235 млн — нейтральный по цене сигнал HOLD с покупкой на просадках; ключевые узлы решения — первый полный квартал Greg Abel как CEO, кэш-дрэг под падающую ставку и лучшее в peer-группе страховое ядро (combined ratio 87.1%).",
   "kpis": [
     {
@@ -2080,6 +2080,34 @@
     ]
   },
   "news": [
+    {
+      "date": "20.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "Верховный суд Орегона расширил пересмотр пожарного иска к PacifiCorp",
+        "en": "Oregon Supreme Court expands review of PacifiCorp wildfire case"
+      },
+      "text": {
+        "ru": "20 ноября Верховный суд Орегона расширил пересмотр дела James против PacifiCorp — коммунальной компании в составе Berkshire Hathaway Energy — включив в него все вопросы, ранее поднятые в Апелляционном суде штата. Апелляционный суд единогласно отменил вынесенное решение и вернул дело в суд первой инстанции, сочтя июньское разбирательство 2023 года ущемляющим права компании. PacifiCorp сообщает, что урегулировала почти 90% известных требований на общую сумму $2,3 млрд по пожарам, не связанным с Beachie Creek/Santiam Canyon. Устные слушания в Верховном суде штата назначены на 6 апреля 2027 года.",
+        "en": "On 20 November the Oregon Supreme Court expanded its review of James v. PacifiCorp, the Berkshire Hathaway Energy utility, to cover every issue previously raised before the state Court of Appeals. The Court of Appeals had unanimously reversed the verdict and remanded the case to the trial court, finding that a June 2023 proceeding was prejudicial to the company. PacifiCorp says it has resolved nearly 90% of known claims, totalling $2.3bn, for fires other than Beachie Creek/Santiam Canyon. Oral argument before the state Supreme Court is set for 6 April 2027."
+      },
+      "url": "https://www.pacificorp.com/about/newsroom/news-releases/osc-expands-review-labor-day-2020-wildfire-litigation.html",
+      "image": null
+    },
+    {
+      "date": "18.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "BNSF требует от STB отклонить слияние Union Pacific и Norfolk Southern",
+        "en": "BNSF asks STB to reject the Union Pacific-Norfolk Southern merger"
+      },
+      "text": {
+        "ru": "Железнодорожная дочка Berkshire — BNSF — 18 ноября подала в Совет по наземному транспорту (Surface Transportation Board, STB) возражения, призывая отклонить предложенное слияние Union Pacific и Norfolk Southern. По оценке BNSF, сделка отдала бы одной железной дороге контроль примерно над половиной грузовых железнодорожных перевозок США и оставила бы более 10 000 клиентских площадок без конкурирующего перевозчика. BNSF заявила, что категорически против сделки, и одновременно изложила условия, которых будет добиваться в случае её одобрения. Ответы на поданные 18 ноября материалы STB ожидает до 16 февраля 2027 года.",
+        "en": "BNSF, Berkshire's railroad, filed comments with the Surface Transportation Board (STB) on 18 November urging it to deny the proposed Union Pacific-Norfolk Southern merger. BNSF argues the deal would hand a single railroad control of roughly half of all US rail shipments and leave more than 10,000 customer facilities without a competing carrier. The railroad said it is firmly opposed, while also setting out the conditions it would seek should the Board approve the deal. Responses to the 18 November filings are due by 16 February 2027."
+      },
+      "url": "https://bnsf.com/customer-notifications/our-nov-18-filing-on-the-proposed-up-ns-merger-what-we-filed-and-why",
+      "image": null
+    },
     {
       "date": "16.11.2026",
       "type": "insider",

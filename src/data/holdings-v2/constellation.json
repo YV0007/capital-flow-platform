@@ -3,7 +3,7 @@
   "name": "Constellation Software",
   "ticker": "CSU.TO",
   "type": "serial acquirer",
-  "asOf": "23.11.2026",
+  "asOf": "30.11.2026",
   "tagline": "Constellation скупает и держит навсегда нишевые vertical market software (VMS) бизнесы, управляя ими децентрализованно; машина работает на собственном денежном потоке — FCFA2S +44% г/г и ~$1,6 млрд развёрнуто за H1'26 на фоне де-рейтинга акции (−42,6% за год) и переходного риска после ухода основателя Mark Leonard.",
   "kpis": [
     {
@@ -2288,6 +2288,20 @@
     ]
   },
   "news": [
+    {
+      "date": "23.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "Volaris Group купила бизнес казино-ПО Win Systems (WIGOS), сумма не раскрыта",
+        "en": "Volaris Group buys Win Systems' casino software business (WIGOS), terms undisclosed"
+      },
+      "text": {
+        "ru": "23 ноября 2026 года Volaris Group — операционная группа (operating group) Constellation Software — объявила о покупке бизнеса казино-ПО компании Win Systems вместе с её флагманской платформой WIGOS Casino Management System (CMS), запущенной в 2010 году. Win Systems основана в 1996 году и базируется в Барселоне; её софт обслуживает около 150 операторов казино, бинго и игорного бизнеса и подключён к более чем 100 000 игровых автоматов в более чем 600 локациях в более чем 30 странах. Сделка не включает игорные операции Win Systems, финансовые условия не раскрыты. Бизнес останется самостоятельным внутри Bruce Portfolio группы Volaris: CEO становится Marc Keller, соучредители Eric Benchimol и Dario Zutel остаются в компании, а для Volaris это первая инвестиция в игорные технологии (gaming technology).",
+        "en": "On 23 November 2026 Volaris Group, an operating group of Constellation Software, announced the acquisition of Win Systems' casino management software business, including its flagship WIGOS Casino Management System launched in 2010. Founded in 1996 and headquartered in Barcelona, Win Systems serves roughly 150 casino, bingo and gaming operators, with software connected to more than 100,000 gaming machines across more than 600 venues in more than 30 countries. The deal excludes Win Systems' gaming operations and financial terms were not disclosed. Win Systems will operate independently within Volaris' Bruce Portfolio under new CEO Marc Keller, with co-founders Eric Benchimol and Dario Zutel staying on; Volaris describes it as its first investment in gaming technology."
+      },
+      "url": "https://www.volarisgroup.com/press-room/win-systems-casino-management-system-acquired-by-volaris-group/",
+      "image": null
+    },
     {
       "date": "06.11.2026",
       "type": "news",

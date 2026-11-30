@@ -3,7 +3,7 @@
   "name": "Pershing Square",
   "ticker": "PSH LN / PSHD LN",
   "type": "true holdco / closed-end fund",
-  "asOf": "23.11.2026",
+  "asOf": "30.11.2026",
   "tagline": "Концентрированный активистский хедж-фонд Билла Экмана с бессрочным капиталом: 11 позиций, NAV $74/акц., цена $49 — устойчивый дисконт ~34%.",
   "kpis": [
     {
@@ -1933,6 +1933,34 @@
     ]
   },
   "news": [
+    {
+      "date": "26.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "NAV PSH опустился до $78,13, доходность с начала года -7,8%",
+        "en": "PSH net asset value slips to $78.13, YTD return -7.8%"
+      },
+      "text": {
+        "ru": "В регулярной недельной публикации Pershing Square Holdings раскрыла стоимость чистых активов (NAV) на уровне $78,13 (£59,57) за акцию по состоянию на закрытие торгов 24 ноября 2026 года против $79,63 неделей ранее. Доходность с начала года ухудшилась до -7,8% с -6,0%. За неделю NAV на акцию снизился на $1,50, или примерно на 1,9%.",
+        "en": "In its regular weekly disclosure Pershing Square Holdings reported net asset value of $78.13 (£59.57) per share as of the close of business on 24 November 2026, down from $79.63 a week earlier. The year-to-date return worsened to -7.8% from -6.0%. NAV per share fell $1.50 over the week, a decline of roughly 1.9%."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-releases-regular-weekly-net-asset-value-and-year-to-date-return-as-of-24-november-2026/",
+      "image": null
+    },
+    {
+      "date": "23.11.2026",
+      "type": "dividend",
+      "title": {
+        "ru": "PSH переходит на ежемесячные дивиденды: $2,00 на акцию в год, рост выплат на 170%",
+        "en": "PSH moves to monthly dividends: $2.00 per share a year, a 170% payout increase"
+      },
+      "text": {
+        "ru": "Совет директоров Pershing Square Holdings утвердил новую дивидендную политику: с I квартала 2027 года фонд перейдёт на ежемесячные выплаты в $0,1667 на публичную акцию, то есть $2,00 в год. Это около 2,7% стоимости чистых активов (NAV) на акцию — против указанных в релизе $74,92 на 20 ноября 2026 года — и примерно 4,1% цены закрытия акции на ту же дату, что означает рост распределения на 170% по сравнению с действующей политикой в 1% среднего NAV прошлого года, выплачиваемого ежеквартально. Новая политика заменяет прежнюю с 1 января 2027 года, а дивиденд за IV квартал 2026 года в $0,1837 на публичную акцию, подлежащий выплате 18 декабря 2026 года, остаётся в силе. Каждая выплата обусловлена требованиями платёжеспособности по закону Гернси и условием, что совокупный долг останется ниже трети капитализации компании; аналитики связывают решение с попыткой расширить базу инвесторов и сократить дисконт к NAV (discount to NAV), достигший около 38%.",
+        "en": "The board of Pershing Square Holdings has approved a new dividend policy: from the first quarter of 2027 the fund will pay monthly cash dividends of $0.1667 per Public Share, or $2.00 a year. That equals roughly 2.7% of NAV per Public Share — measured in the release against $74.92 as of 20 November 2026 — and about 4.1% of the closing share price on the same date, amounting to a 170% increase on the current policy of 1% of the prior year's average NAV paid quarterly. The new policy replaces the existing one with effect from 1 January 2027, while the fourth-quarter 2026 dividend of $0.1837 per Public Share, payable on 18 December 2026, is unaffected. Each payment is conditional on Guernsey solvency requirements and on total indebtedness staying below one third of total capitalisation; analysts read the move as an attempt to widen the shareholder base and narrow a discount to NAV of around 38%."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-announces-new-dividend-policy/",
+      "image": null
+    },
     {
       "date": "19.11.2026",
       "type": "news",

@@ -3,7 +3,7 @@
   "name": "SoftBank Group",
   "ticker": "9984.T · SFTBY",
   "type": "vision-fund holdco",
-  "asOf": "23.11.2026",
+  "asOf": "30.11.2026",
   "tagline": "SBG — инвестиционный холдинг, чья equity value of holdings на ~76% сосредоточена в Arm (¥19.15T, консолидирован) и Vision Fund 2 (¥17.19T, внутри доминирует OpenAI); акция торгуется с дисконтом ~49% к raw NAV/share ¥7,029, а возможный перенос OpenAI IPO на 2027 — live-катализатор, склоняющий решение к hold до прояснения сроков IPO и рефинанса $40B bridge loan.",
   "kpis": [
     {
@@ -3172,6 +3172,48 @@
     ]
   },
   "news": [
+    {
+      "date": "26.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "CDS на долг SoftBank впервые за четыре года превысили 500 б.п.",
+        "en": "SoftBank credit risk tops 500 basis points for the first time in four years"
+      },
+      "text": {
+        "ru": "Стоимость пятилетних кредитных дефолтных свопов (CDS) на долг SoftBank Group выросла до 516 базисных пунктов — максимума с октября 2022 года и первого превышения уровня 500 б.п. почти за четыре года. Спред по долларовым облигациям, размещённым в сентябре с рекордным для компании купоном 9,75%, расширился примерно на 40% с момента выпуска, до около 644 б.п. S&P Global Ratings в ноябре отметило, что показатель loan-to-value (отношение долга к стоимости активов) поднялся выше 30% при пороге 35%, после которого агентство рассматривает понижение рейтинга. Финансовые расходы группы в июле–сентябре выросли в 2,6 раза год к году, до 461,9 млрд иен.",
+        "en": "SoftBank Group's five-year credit-default swaps widened to 516 basis points, the highest since October 2022 and the first time its credit risk has topped 500 basis points in about four years. The spread on the dollar bond it sold in September with a record 9.75% coupon has widened some 40% since issuance, to roughly 644 basis points. S&P Global Ratings said this month that the group's loan-to-value ratio had risen above 30%, approaching the 35% threshold at which it would consider a downgrade. Finance costs in July-September rose 2.6 times year on year to ¥461.9 billion."
+      },
+      "url": "https://finance.yahoo.com/technology/ai/articles/softbank-credit-risk-tops-500-030009520.html",
+      "image": null
+    },
+    {
+      "date": "25.11.2026",
+      "type": "news",
+      "title": {
+        "ru": "Акции SoftBank в Токио упали на 14,8% на распродаже ИИ-бумаг",
+        "en": "SoftBank shares slump 14.8% in Tokyo as the AI selloff resumes"
+      },
+      "text": {
+        "ru": "25 ноября в Токио акции SoftBank Group, одного из крупнейших инвесторов OpenAI, упали на 14,8%. Индекс Nikkei 225 по итогам сессии снизился на 2,8%, до 57 011,62 пункта. Распродажа затронула бумаги, связанные с искусственным интеллектом, после отступления рынка в США.",
+        "en": "SoftBank Group, one of OpenAI's largest investors, slumped 14.8% in Tokyo on 25 November. The Nikkei 225 ended the session down 2.8% at 57,011.62. The selling hit AI-linked shares across the region after a retreat on Wall Street."
+      },
+      "url": "https://abcnews.com/Business/wireStory/asian-stocks-decline-ai-shares-tumble-after-retreat-138431273",
+      "image": null
+    },
+    {
+      "date": "23.11.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Рене Хаас станет вице-председателем SoftBank Group с 1 декабря",
+        "en": "Rene Haas to become SoftBank Group vice chairman from 1 December"
+      },
+      "text": {
+        "ru": "SoftBank Group 23 ноября объявила о назначении Рене Хааса членом совета директоров и вице-председателем группы с 1 декабря 2026 года. При этом Хаас сохранит пост генерального директора (CEO) Arm. Arm со своей стороны сообщила, что Хаас подтвердил долгосрочные обязательства по руководству компанией: новое соглашение рассчитано до 2033 года.",
+        "en": "On 23 November SoftBank Group said Rene Haas will join its board as a director and vice chairman, effective 1 December 2026. Haas will stay on as chief executive of Arm. Arm separately said he has affirmed his long-term commitment to leading the company, under a new agreement running through 2033."
+      },
+      "url": "https://group.softbank/en/news/press/20261123",
+      "image": null
+    },
     {
       "date": "20.11.2026",
       "type": "news",
