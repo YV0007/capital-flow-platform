@@ -3,7 +3,7 @@
   "name": "Fairfax Financial",
   "ticker": "FFH.TO",
   "type": "true holdco",
-  "asOf": "30.11.2026",
+  "asOf": "07.12.2026",
   "tagline": "Канадский страховой холдинг (страхование имущества и ответственности и перестрахование) с долгосрочным портфелем value-инвестиций; 2025 — рекордный год (net earnings $4.77B, combined ratio 93.0%, BVPS $1,260.19), но акция переоценилась с дисконта к book (0.74x в 2021) до премии ~1.4–1.5x USD — основной re-rating уже позади, при key-person риске (Watsa, 75 лет) и ускорившемся buyback.",
   "kpis": [
     {
@@ -2328,6 +2328,34 @@
     }
   ],
   "news": [
+    {
+      "date": "03.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Всеиндийская забастовка банковских профсоюзов против продажи IDBI Bank структуре Fairfax",
+        "en": "Indian bank unions strike nationwide against the sale of IDBI Bank to Fairfax"
+      },
+      "text": {
+        "ru": "3 декабря 2026 года профсоюзы AIBEA, AIBOA и BEFI провели всеиндийскую забастовку против продажи контрольного пакета IDBI Bank структуре Fairfax; в акции, организованной United Forum of IDBI Officers and Employees, участвовали около 250 тыс. сотрудников, работа отделений ряда государственных банков была нарушена. Правительство Индии и LIC продают Fairfax совокупно 60,72% IDBI Bank за 52 878 крор рупий; сейчас им принадлежит около 94% банка. Профсоюзы требуют, чтобы Резервный банк Индии (RBI) остановил сделку, и настаивают на расследовании объединённой парламентской комиссии (Joint Parliamentary Committee). Сделку одобрил Комитет Кабинета министров по экономическим вопросам (CCEA) в октябре.",
+        "en": "On 3 December 2026 the AIBEA, AIBOA and BEFI unions staged a nationwide strike against the sale of a controlling stake in IDBI Bank to Fairfax; about 250,000 employees took part in the action organised by the United Forum of IDBI Officers and Employees, and branch services at several public sector banks were disrupted. The government of India and LIC are selling Fairfax a combined 60.72% of IDBI Bank for Rs 52,878 crore; together they currently hold roughly 94% of the lender. The unions are demanding that the Reserve Bank of India (RBI) halt the transaction and are pressing for a Joint Parliamentary Committee inquiry. The Cabinet Committee on Economic Affairs (CCEA) approved the sale in October."
+      },
+      "url": "https://www.tradingview.com/news/moodys:f6fb4701551db:0-bank-strike-disrupts-psu-services-over-idbi-privatisation/",
+      "image": null
+    },
+    {
+      "date": "01.12.2026",
+      "type": "dividend",
+      "title": {
+        "ru": "Fairfax объявила квартальный дивиденд по привилегированным акциям серии K",
+        "en": "Fairfax declares quarterly dividend on Series K preferred shares"
+      },
+      "text": {
+        "ru": "1 декабря 2026 года Fairfax Financial Holdings объявила дивиденд в размере 0,315313 долл. на каждую находящуюся в обращении привилегированную акцию (preferred share) серии K. Выплата состоится 31 декабря 2026 года акционерам, зарегистрированным на дату закрытия реестра (record date) 14 декабря 2026 года. С дивидендов, выплачиваемых нерезидентам Канады, удерживается канадский налог у источника. Пресс-релиз подан в SEC как приложение 99.1 к форме 6-K.",
+        "en": "On 1 December 2026 Fairfax Financial Holdings declared a dividend of $0.315313 on each of its outstanding Series K preferred shares. It is payable on 31 December 2026 to shareholders of record on 14 December 2026. Canadian withholding tax applies to dividends paid to non-residents of Canada. The press release was filed with the SEC as Exhibit 99.1 to a Form 6-K."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/915191/000110465926133420/tm2630847d1_ex99-1.htm",
+      "image": null
+    },
     {
       "date": "20.11.2026",
       "type": "news",

@@ -3,7 +3,7 @@
   "name": "TPG Inc",
   "ticker": "TPG",
   "type": "asset manager",
-  "asOf": "30.11.2026",
+  "asOf": "07.12.2026",
   "tagline": "> Публичный alternative asset manager с $306.2B AUM (31.03.2026); доход всё больше опирается на предсказуемые management fees — LTM FRE впервые перешёл $1B при FRE margin 44% за квартал. Решение по позиции опирается на устойчивость fee-базы в Credit ($95.2B, +30% г/г), исполнение fundraise-таргета >$50B/2026 и переход на нового CFO в момент жёсткого guidance.",
   "kpis": [
     {
@@ -2325,6 +2325,48 @@
     }
   ],
   "news": [
+    {
+      "date": "03.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "TPG назначила страновых руководителей в Азии с 1 января 2027 года",
+        "en": "TPG appoints country heads across Asia effective 1 January 2027"
+      },
+      "text": {
+        "ru": "Объявленная 3 декабря 2026 года реорганизация TPG, управляющей активами на $346 млрд (AUM), вводит в Азиатско-Тихоокеанском регионе страновых руководителей с 1 января 2027 года. Доминик Пиконе возглавит Гонконг, Зубин Ирани и Анкур Тадан станут со-главами Индии, Санхун Ли возглавит Южную Корею, Тэцу Яока — Японию, а Винсент Вонг станет со-главой Австралии и Новой Зеландии. Назначения охватывают пять рынков региона.",
+        "en": "A reorganisation announced on 3 December 2026 gives TPG, which runs $346bn of assets under management (AUM), dedicated country heads across Asia-Pacific from 1 January 2027. Dominic Picone will lead Hong Kong, Zubin Irani and Ankur Thadan will co-head India, Sanghoon Lee will lead South Korea, Tetsu Yaoka will lead Japan, and Vincent Wong becomes co-head of Australia and New Zealand. The appointments cover five markets in the region."
+      },
+      "url": "https://www.caproasia.com/2026/12/03/united-states-346-billion-private-equity-firm-tpg-apac-leadership-changes-1-1-27-1-dominic-picone-as-head-of-hong-kong-2-zubin-irani-ankur-thadan-as-co-heads-of-india-3-sanghoon-lee-as-head/",
+      "image": null
+    },
+    {
+      "date": "02.12.2026",
+      "type": "insider",
+      "title": {
+        "ru": "TPG полностью вышла из LifeStance Health, продав акции на $589,3 млн",
+        "en": "TPG fully exits LifeStance Health with $589.3m share sale"
+      },
+      "text": {
+        "ru": "Структуры TPG 2 декабря 2026 года продали 42 458 592 акции LifeStance Health Group по цене $13,88 за акцию на общую сумму около $589,3 млн. После сделки принадлежащий им пакет обыкновенных акций равен нулю, и в форме 4 (Form 4) TPG GP A, LLC, Джеймс Коултер и Джон Уинкелрид указаны как «бывшие владельцы 10%». Пакет удерживался косвенно через TPG VIII Lynnwood Holdings Aggregation, L.P.; форма 4 подана в SEC 4 декабря 2026 года.",
+        "en": "TPG entities sold 42,458,592 shares of LifeStance Health Group on 2 December 2026 at $13.88 per share, for a total of roughly $589.3m. The sale took their common-stock position to zero, and the Form 4 lists TPG GP A, LLC, James Coulter and Jon Winkelried as \"Former 10% Owner\". The stake had been held indirectly through TPG VIII Lynnwood Holdings Aggregation, L.P., and the Form 4 was filed with the SEC on 4 December 2026."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1845257/000199937126027056/tpg-form4_120426.xml",
+      "image": null
+    },
+    {
+      "date": "02.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "TPG через The Rise Fund IV заявила в ACCC покупку свыше 30% AlayaCare",
+        "en": "TPG files with ACCC to buy over 30% of AlayaCare via The Rise Fund IV"
+      },
+      "text": {
+        "ru": "2 декабря 2026 года сделка по приобретению более 30% в канадском разработчике ПО для управления уходом AlayaCare была заявлена в Австралийскую комиссию по конкуренции и защите потребителей (ACCC) и находится на первой фазе рассмотрения. Покупателем выступает импакт-платформа TPG — The Rise Fund IV Acacia. Финансовые условия не раскрыты; приём возражений закрывается 10 декабря 2026 года, решение ACCC ожидается 2 февраля 2027 года.",
+        "en": "A proposed acquisition of more than 30% of AlayaCare, the Canadian-founded care-management software provider, was notified to the Australian Competition and Consumer Commission (ACCC) on 2 December 2026 and is in Phase 1 assessment. The buyer is TPG's impact vehicle The Rise Fund IV Acacia. Financial terms were not disclosed; submissions close on 10 December 2026 and the ACCC's determination is due on 2 February 2027."
+      },
+      "url": "https://theweeklysource.com.au/tpg-bids-for-over-30-per-cent-of-aged-care-software-provider-alayacare",
+      "image": null
+    },
     {
       "date": "26.11.2026",
       "type": "news",

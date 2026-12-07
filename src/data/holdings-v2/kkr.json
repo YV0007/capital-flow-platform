@@ -3,7 +3,7 @@
   "name": "KKR & Co",
   "ticker": "KKR",
   "type": "asset manager",
-  "asOf": "30.11.2026",
+  "asOf": "07.12.2026",
   "tagline": "Глобальный alternative asset manager (AUM $757.9B): комиссионная база растёт (FRE +14% LTM, margin 69%), но ANI вырос лишь +5% из-за переноса монетизаций — это проблема тайминга окна выходов, не базы; акция −41% от пика, оба Co-CEO докупали на просадке.",
   "kpis": [
     {
@@ -2618,6 +2618,48 @@
     ]
   },
   "news": [
+    {
+      "date": "04.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "ACCC одобрила поглощение Steadfast консорциумом KKR и Dragoneer",
+        "en": "ACCC clears KKR and Dragoneer consortium's takeover of Steadfast"
+      },
+      "text": {
+        "ru": "Австралийская комиссия по конкуренции и защите потребителей (ACCC) одобрила поглощение страхового брокера Steadfast Group консорциумом во главе с KKR и Dragoneer, заключив, что сделка вряд ли существенно ослабит конкуренцию на каком-либо рынке; о решении стало известно 4 декабря 2026 года. Решение принято в рамках первой фазы рассмотрения, дедлайн которой был 22 декабря. Акционеры Steadfast одобрили схему поглощения (scheme of arrangement) по цене $6 за акцию 27 ноября — 99,58% голосов «за»; агентства по андеррайтингу будут проданы американскому оптовому дистрибьютору Amwins. Остаются согласования FIRB, британского FCA и Валютного управления Сингапура: судебное слушание ожидается 22 декабря, реализация сделки — 19 января.",
+        "en": "Australia's competition regulator, the ACCC, cleared the takeover of insurance broker Steadfast Group by a consortium led by KKR and Dragoneer, finding the deal unlikely to substantially lessen competition in any market; the decision was reported on 4 December 2026. It came within the first-phase review, which had a 22 December deadline. Steadfast shareholders approved the $6 per share scheme of arrangement on 27 November with 99.58% of votes cast in favour, and the underwriting agencies are to be sold on to US wholesale distributor Amwins. Approvals from FIRB, the UK FCA and the Monetary Authority of Singapore are still outstanding; the court hearing is expected on 22 December and implementation on 19 January."
+      },
+      "url": "https://www.insurancebusinessmag.com/au/news/mergers-acquisitions/accc-clears-steadfast-takeover-600045.aspx",
+      "image": null
+    },
+    {
+      "date": "04.12.2026",
+      "type": "insider",
+      "title": {
+        "ru": "KKR продаёт 21,5 млн акций BrightView по $9,10 во вторичном размещении",
+        "en": "KKR sells 21.5m BrightView shares at $9.10 in secondary offering"
+      },
+      "text": {
+        "ru": "BrightView Holdings объявила о ценообразовании вторичного размещения (secondary offering) 21 533 123 акций, которые продаёт акционер, аффилированный с KKR & Co. Цена размещения — $9,10 за акцию, что даёт около $196 млн валовой выручки; сама BrightView акций не продаёт и выручки от размещения не получает. Параллельно BrightView одобрила выкуп 10 000 000 акций у андеррайтеров по той же цене, которую те платят продающему акционеру, без андеррайтерских комиссий на выкупаемые бумаги. Закрытие размещения и выкупа ожидается 9 декабря 2026 года.",
+        "en": "BrightView Holdings priced a secondary offering of 21,533,123 shares being sold by a selling stockholder affiliated with KKR & Co. The shares were priced at $9.10 each, implying roughly $196m in gross proceeds; BrightView is selling no shares and receives no proceeds from the offering. Alongside it, BrightView authorised the repurchase of 10,000,000 shares from the underwriters at the same price the underwriters pay the selling stockholder, with no underwriting fees on the repurchased shares. The offering and the repurchase are expected to close on 9 December 2026."
+      },
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-4-brightview-announces-pricing-of-secondary-offering-and-share-repurchase",
+      "image": null
+    },
+    {
+      "date": "02.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Helix (KKR), Vistra и Diamondback: СП на $2,3 млрд и 486 МВт для ИИ-кампуса в Техасе",
+        "en": "KKR-backed Helix, Vistra and Diamondback form $2.3bn 486MW Texas AI venture"
+      },
+      "text": {
+        "ru": "2 декабря 2026 года Vistra, Diamondback Energy и Helix Digital Infrastructure — разработчик дата-центров, созданный при участии KKR в числе анкорных инвесторов — объявили о создании совместного предприятия для энергоснабжения кампуса дата-центров под искусственный интеллект на ранчо Bryant Ranch близ Мидленда, Техас. Инвестиции первой фазы составят около $2,3 млрд: 486 МВт модульной газовой генерации с накопителями энергии, которую построит и будет эксплуатировать Vistra по 15-летнему соглашению о покупке электроэнергии (PPA) с «передовой ИИ-лабораторией». Diamondback предоставляет около 2 000 акров из 30 000-акрового ранчо и газ собственной добычи в Permian; коммерческая эксплуатация намечена на IV квартал 2027 года. Подключение к сети мощностью до 800 МВт возможно не ранее 2029 года и зависит от исследований ERCOT Batch Zero, при полном масштабе проекта около 1,2 ГВт.",
+        "en": "On 2 December 2026 Vistra, Diamondback Energy and Helix Digital Infrastructure — a data centre developer whose anchor investors include KKR — announced a joint venture to power an AI data centre campus at Bryant Ranch near Midland, Texas. The first phase involves about $2.3bn of investment in 486MW of modular natural gas generation plus energy storage, built and operated by Vistra under a 15-year power purchase agreement (PPA) with a leading frontier AI lab. Diamondback is contributing roughly 2,000 acres of the 30,000-acre ranch along with natural gas from its own Permian production; commercial operations are targeted for the fourth quarter of 2027. A grid connection of up to 800MW is possible as early as 2029, subject to ERCOT Batch Zero studies, with the full project around 1.2GW."
+      },
+      "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/",
+      "image": null
+    },
     {
       "date": "30.11.2026",
       "type": "news",

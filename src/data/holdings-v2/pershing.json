@@ -3,7 +3,7 @@
   "name": "Pershing Square",
   "ticker": "PSH LN / PSHD LN",
   "type": "true holdco / closed-end fund",
-  "asOf": "30.11.2026",
+  "asOf": "07.12.2026",
   "tagline": "Концентрированный активистский хедж-фонд Билла Экмана с бессрочным капиталом: 11 позиций, NAV $74/акц., цена $49 — устойчивый дисконт ~34%.",
   "kpis": [
     {
@@ -1933,6 +1933,34 @@
     ]
   },
   "news": [
+    {
+      "date": "03.12.2026",
+      "type": "dividend",
+      "title": {
+        "ru": "PSH выкупила 15 457 акций по $52,19 при NAV $80,24",
+        "en": "PSH buys back 15,457 shares at $52.19 against NAV of $80.24"
+      },
+      "text": {
+        "ru": "3 декабря Pershing Square Holdings сообщила, что 2 декабря 2026 года приобрела 15 457 публичных акций (Public Shares) по средней цене $52,19 за акцию в рамках программы обратного выкупа акций (buyback): 12 510 акций по линии PSH и 2 947 — по линии PSHD. После сделки количество публичных акций в обращении сократилось до 171 948 909. Выкуп проводится с дисконтом около 35% к NAV $80,24 на 30 ноября 2026 года, то есть каждая выкупленная акция увеличивает NAV на оставшиеся акции.",
+        "en": "On 3 December Pershing Square Holdings disclosed that it had purchased 15,457 Public Shares on 2 December 2026 at an average price of $52.19 per share under its share buyback programme — 12,510 on the PSH line and 2,947 on the PSHD line. Following the purchase, 171,948,909 Public Shares remain outstanding. The repurchases are being made at a discount of roughly 35% to the NAV of $80.24 as of 30 November 2026, so each share bought back is accretive to NAV per remaining share."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-announces-transactions-in-own-shares-and-weekly-summary-of-transactions-in-own-shares-2-december-2026/",
+      "image": null
+    },
+    {
+      "date": "02.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "PSH: NAV на 30.11.2026 — $80,24, ноябрь +1,7%, с начала года -5,3%",
+        "en": "PSH NAV at 30.11.2026 is $80.24, November +1.7%, YTD -5.3%"
+      },
+      "text": {
+        "ru": "2 декабря Pershing Square Holdings опубликовала отчёт о стоимости чистых активов (NAV) и результатах за ноябрь 2026 года: NAV на 30 ноября 2026 года составила $80,24 на акцию, или £61,54. Чистая доходность за ноябрь — +1,7%, с начала года — -5,3%; валовая доходность составила +1,8% за месяц и -4,1% с начала года. Активы под управлением (AUM) самой PSH — $17 352,2 млн, в портфеле 18 длинных позиций и ни одной короткой. При цене акции на Лондонской бирже $52,00 дисконт к NAV (discount to NAV) составляет около 35%, а high water mark на акцию после сентябрьского дивиденда равен $84,69.",
+        "en": "On 2 December Pershing Square Holdings released its net asset value (NAV) and performance report for November 2026: NAV stood at $80.24 per share, or £61.54, as of 30 November 2026. The net return was +1.7% for November and -5.3% year to date, with gross returns of +1.8% for the month and -4.1% YTD. PSH's own assets under management (AUM) were $17,352.2 million, with 18 long positions and no shorts. Against a London share price of $52.00 the discount to NAV is roughly 35%, and the per-share high water mark after the September dividend is $84.69."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-releases-monthly-net-asset-value-and-performance-report-for-november-2026/",
+      "image": null
+    },
     {
       "date": "26.11.2026",
       "type": "news",

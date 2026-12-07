@@ -3,7 +3,7 @@
   "name": "BlackRock",
   "ticker": "BLK",
   "type": "asset manager",
-  "asOf": "30.11.2026",
+  "asOf": "07.12.2026",
   "tagline": "BlackRock — крупнейший в мире asset manager ($13.89 трлн AUM): доход — комиссии с управляемых активов, экономику делают iShares ETF (44% base fees) и высокомаржинальные private markets после GIP/HPS/Preqin. Решение hold/add/cut держится на конверсии рекордных притоков ($744 млрд LTM) в base/performance fees при as-adjusted марже >45%; акция при этом у 52-недельного минимума и ниже исторической forward P/E.",
   "kpis": [
     {
@@ -2689,6 +2689,48 @@
     ]
   },
   "news": [
+    {
+      "date": "03.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "BlackRock и WTW создают суперфонд для британских пенсионных схем DB",
+        "en": "BlackRock and WTW to launch UK defined benefit pension superfund"
+      },
+      "text": {
+        "ru": "3 декабря 2026 года BlackRock и WTW объявили о планах запустить суперфонд (superfund) для консолидации британских пенсионных схем с установленными выплатами (defined benefit, DB) — от небольших до крупнейших в стране. BlackRock выступит ведущим управляющим активами, сосредоточившись на формировании капитала, и сам инвестирует в суперфонд; WTW станет ведущим сервис-провайдером, отвечая за актуарные расчёты, администрирование и инвестиционный консалтинг. Надзор возьмёт на себя независимый совет доверительных управляющих. По оценке компаний, частный рынок DB в Великобритании насчитывает около 5 000 схем с суммарными активами порядка £1,1 трлн; запуск зависит от прохождения оценки регулятора The Pensions Regulator (TPR).",
+        "en": "On 3 December 2026 BlackRock and WTW announced plans to launch a superfund to consolidate UK defined benefit (DB) pension schemes, from small ones up to the largest in the country. BlackRock will act as lead investment manager, focusing on capital formation, and will itself invest in the superfund; WTW will be lead service provider, handling actuarial, administration and investment advisory services. An independent trustee board will provide oversight. The firms put the UK private-sector DB market at around 5,000 schemes with roughly £1.1trn of combined assets, and the launch is conditional on completing The Pensions Regulator's (TPR) assessment process."
+      },
+      "url": "https://europeanpensions.net/ep/BlackRock-and-WTW-announce-plans-to-launch-new-UK-DB-superfund.php",
+      "image": null
+    },
+    {
+      "date": "02.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Консорциум GIP и EQT закрыл выкуп AES за $10,7 млрд",
+        "en": "GIP/EQT-led consortium completes $10.7bn take-private of AES"
+      },
+      "text": {
+        "ru": "2 декабря 2026 года AES сообщила о завершении выкупа компании консорциумом под управлением Global Infrastructure Partners (GIP, инфраструктурное подразделение BlackRock) и EQT. Акционеры AES получили $15,00 за акцию, что соответствует совокупной стоимости акционерного капитала (equity value) $10,7 млрд и стоимости предприятия (enterprise value) около $35,1 млрд. В консорциум также вошли фонд EQT Infrastructure VI, пенсионная система CalPERS и Qatar Investment Authority; сделка на 100% оплачена собственным капиталом. Акции AES сняты с торгов на NYSE, президентом и CEO назначен Рикардо Мануэль Фалу, Андрес Глуски остаётся председателем совета директоров.",
+        "en": "On 2 December 2026 AES announced the completion of its take-private by a consortium led by Global Infrastructure Partners (GIP), BlackRock's infrastructure arm, and EQT. AES shareholders received $15.00 per share, equivalent to total equity value of $10.7bn and an enterprise value of roughly $35.1bn. The consortium also included the EQT Infrastructure VI fund, CalPERS and the Qatar Investment Authority, and funded 100% of the purchase price with equity. AES shares ceased trading on the NYSE; Ricardo Manuel Falú was appointed President and CEO, with Andrés Gluski staying on as Chairman."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_ex99-1.htm",
+      "image": null
+    },
+    {
+      "date": "02.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "BlackRock подала в SEC первые три биржевых интервальных фонда (ETIF)",
+        "en": "BlackRock files first three exchange-traded interval funds with the SEC"
+      },
+      "text": {
+        "ru": "2 декабря 2026 года BlackRock подала в SEC регистрационные заявления на три первых биржевых интервальных фонда (exchange-traded interval fund, ETIF): BlackRock Total Income ETIF, BlackRock Tech & Venture ETIF и BlackRock Systematic Total U.S. Equity ETIF. Каждый фонд сможет размещать до 50% активов на частных рынках (private markets), при этом паи торгуются на бирже, а предъявлять их фонду напрямую смогут только авторизованные участники — через ежемесячные оферты выкупа. Заявления поданы через две недели после обращения BlackRock за освобождением (exemptive relief) по Закону об инвестиционных компаниях. В предварительных документах прямо указан риск того, что паи ETIF будут торговаться со «значительным и/или устойчивым» дисконтом к стоимости чистых активов (NAV).",
+        "en": "On 2 December 2026 BlackRock filed registration statements with the SEC for its first three exchange-traded interval funds (ETIFs): BlackRock Total Income ETIF, BlackRock Tech & Venture ETIF and BlackRock Systematic Total U.S. Equity ETIF. Each fund would be able to put up to 50% of assets into private markets; shares would trade on an exchange, while only authorised participants could tender them directly to the fund, via monthly repurchase offers. The filings came two weeks after BlackRock's request for exemptive relief under the Investment Company Act. The preliminary documents warn explicitly that ETIF shares could trade at a \"significant and/or persistent\" discount to net asset value (NAV)."
+      },
+      "url": "https://www.mofo.com/resources/insights/261204-mofos-financial-markets-innovation",
+      "image": null
+    },
     {
       "date": "26.11.2026",
       "type": "news",

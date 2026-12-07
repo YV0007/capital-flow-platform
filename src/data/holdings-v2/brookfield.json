@@ -3,7 +3,7 @@
   "name": "Brookfield",
   "ticker": "BN / BAM",
   "type": "asset manager",
-  "asOf": "30.11.2026",
+  "asOf": "07.12.2026",
   "tagline": "BN — материнская холдинговая компания: доля в BAM плюс накопленная прибыль фондов дают ~59% стоимости активов; рынок держит её с ~35% дисконтом к оценке менеджмента ($66.37 vs ~$43).",
   "about": "Глобальный alt-asset manager: ~$1 трлн под управлением + реальные активы на $175 млрд на балансе.",
   "summary": "Brookfield Corporation (BN) — крупнейший в мире владелец реальной инфраструктуры. Управляет ~$1 трлн через фонды и владеет активами на $175 млрд: электростанции, порты, дата-центры, недвижимость, трубопроводы. 250 000 сотрудников управляют активами напрямую — это оператор, не просто фонд. Комиссии $3.1 млрд/год (+18%). Главные ставки: AI-инфраструктура ($200 млрд pipeline), ядерная энергия (Westinghouse), частный кредит (Oaktree). Торгуется с ~35% дисконтом к оценке менеджмента.",
@@ -3290,6 +3290,48 @@
     }
   ],
   "news": [
+    {
+      "date": "03.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Акции Brookfield Corporation Ltd начали торговаться под тикером BN, BNCC — на TSX",
+        "en": "Brookfield Corporation Ltd shares begin trading under BN, BNCC lists on TSX"
+      },
+      "text": {
+        "ru": "3 декабря 2026 года акции класса A с ограниченным правом голоса Brookfield Corporation Ltd. начали торговаться на Нью-Йоркской фондовой бирже и Торонтской фондовой бирже под тикером BN в рамках ранее объявленного корпоративного упрощения. Обменные акции (exchangeable shares) для канадских акционеров, выбравших отсрочку налогообложения, одновременно начали торговаться на TSX под тикером BNCC. Компания перейдёт на американские стандарты учёта US GAAP начиная с первого квартала 2027 года. Начиная с годового отчёта за 2026 финансовый год Brookfield намерена добровольно отчитываться как внутренний эмитент США (U.S. domestic issuer), подавая в SEC формы 10-K, 10-Q и 8-K.",
+        "en": "On 3 December 2026 Brookfield Corporation Ltd.'s class A limited voting shares began trading on the New York Stock Exchange and the Toronto Stock Exchange under the symbol BN, in connection with the previously announced corporate simplification. Exchangeable shares for Canadian shareholders who elected tax deferral began trading on the TSX the same day under the symbol BNCC. The company will adopt U.S. GAAP beginning in the first quarter of 2027. Starting with its annual report for fiscal 2026, Brookfield intends to report voluntarily as a U.S. domestic issuer, filing Forms 10-K, 10-Q and 8-K with the SEC."
+      },
+      "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/03/brookfield-announces-listing-of-new-security/",
+      "image": null
+    },
+    {
+      "date": "01.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Brookfield завершила упрощение структуры: BN и BWS слиты в Brookfield Corporation Ltd",
+        "en": "Brookfield completes simplification: BN and BWS merged into Brookfield Corporation Ltd"
+      },
+      "text": {
+        "ru": "1 декабря 2026 года Brookfield Corporation и Brookfield Wealth Solutions (BWS) завершили реорганизацию по утверждённому судом плану реорганизации (plan of arrangement), в результате которой отчитывающимся эмитентом стала новая структура Brookfield Corporation Ltd. (BN). Акции класса A с ограниченным правом голоса Brookfield Corporation обменены на акции класса A BN в соотношении один к одному; акции BWS также обменены на акции класса A BN один к одному. Отдельные канадские держатели могли вместо этого получить обменные акции (exchangeable shares) Brookfield Canada Corporation (BNCC), которая тоже стала отчитывающимся эмитентом. BWS подала заявление о прекращении статуса отчитывающегося эмитента; первый финансовый год новой структуры завершается 31 декабря 2026 года.",
+        "en": "On 1 December 2026 Brookfield Corporation and Brookfield Wealth Solutions (BWS) completed a reorganization under a court-approved plan of arrangement, with the new entity Brookfield Corporation Ltd. (BN) becoming the reporting issuer. Brookfield Corporation's class A limited voting shares were exchanged for BN class A shares on a one-for-one basis, and BWS shares were likewise exchanged one-for-one for BN class A shares. Certain Canadian holders could instead receive exchangeable shares of Brookfield Canada Corporation (BNCC), which also became a reporting issuer. BWS has applied to cease being a reporting issuer; the new structure's first financial year ends 31 December 2026."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133437/tm2630629d4_ex99-1.htm",
+      "image": null
+    },
+    {
+      "date": "30.11.2026",
+      "type": "dividend",
+      "title": {
+        "ru": "Brookfield Infrastructure продлила выкуп: до 58 055 072 акций, 10% публичного флоата",
+        "en": "Brookfield Infrastructure renews buyback: up to 58,055,072 shares, 10% of public float"
+      },
+      "text": {
+        "ru": "30 ноября 2026 года Торонтская фондовая биржа приняла уведомления о продлении программ обратного выкупа в рамках нормального курса (normal course issuer bid): одно — от Brookfield Infrastructure Partners Inc. по акциям, второе — от Brookfield Infrastructure Partners L.P. по привилегированным паям. Компания сможет выкупить до 10% публичного флоата (public float), то есть до 58 055 072 акций, при 789 480 066 акциях в обращении на 23 ноября 2026 года и флоате 580 550 723 акции; дневной лимит составляет 111 897 акций. По привилегированным паям одобрено до 798 659 паёв серии 9 и до 993 619 паёв серии 11. Выкуп разрешён с 2 декабря 2026 года и действует до 1 декабря 2027 года либо до досрочного завершения.",
+        "en": "On 30 November 2026 the Toronto Stock Exchange accepted notices of intention to renew the normal course issuer bids — one filed by Brookfield Infrastructure Partners Inc. for its shares and one by Brookfield Infrastructure Partners L.P. for its preferred units. The company may repurchase up to 10% of the public float, or up to 58,055,072 shares, against 789,480,066 shares outstanding as at 23 November 2026 and a public float of 580,550,723 shares; the daily limit is 111,897 shares. On the preferred units, up to 798,659 Series 9 units and up to 993,619 Series 11 units are authorized. Repurchases are authorized to commence on 2 December 2026 and the bids terminate on 1 December 2027, or earlier if completed."
+      },
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/brookfield-infrastructure-renews-its-normal-course-issuer-bids/2480061",
+      "image": null
+    },
     {
       "date": "27.11.2026",
       "type": "announcement",

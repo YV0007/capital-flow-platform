@@ -3,7 +3,7 @@
   "name": "Constellation Software",
   "ticker": "CSU.TO",
   "type": "serial acquirer",
-  "asOf": "30.11.2026",
+  "asOf": "07.12.2026",
   "tagline": "Constellation скупает и держит навсегда нишевые vertical market software (VMS) бизнесы, управляя ими децентрализованно; машина работает на собственном денежном потоке — FCFA2S +44% г/г и ~$1,6 млрд развёрнуто за H1'26 на фоне де-рейтинга акции (−42,6% за год) и переходного риска после ухода основателя Mark Leonard.",
   "kpis": [
     {
@@ -2288,6 +2288,20 @@
     ]
   },
   "news": [
+    {
+      "date": "02.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Vesta Software Group (Constellation) купила фитнес-платформу Virtuagym",
+        "en": "Vesta Software Group (Constellation) acquires fitness platform Virtuagym"
+      },
+      "text": {
+        "ru": "2 декабря 2026 года Vesta Software Group, подразделение Constellation Software, объявила о покупке нидерландской Virtuagym B.V. — поставщика интегрированной платформы для фитнес-клубов, персональных тренеров и корпоративных программ благополучия (управление членством, расписание, аналитика, платежи). Virtuagym обслуживает более 5 000 клиентов и насчитывает более 175 сотрудников; условия сделки не раскрыты. Сделка укрепляет позиции Vesta в сегменте вертикального отраслевого ПО (VMS) для индустрии отдыха и фитнеса; приоритетами названы рост на основных европейских рынках, развитие отношений с мультиобъектными (multi-site) клиентами и встроенные платежи (embedded payments).",
+        "en": "On 2 December 2026 Vesta Software Group, a division of Constellation Software, announced the acquisition of Netherlands-based Virtuagym B.V., a provider of an integrated platform for gyms, personal trainers and corporate wellness programmes (member management, scheduling, analytics, payments). Virtuagym serves more than 5,000 customers and employs more than 175 people; terms were not disclosed. The deal strengthens Vesta's position in vertical market software (VMS) for the leisure and fitness industry, with stated priorities of growing core European markets, deepening multi-site customer relationships and developing embedded payments."
+      },
+      "url": "https://www.jonassoftware.com/vesta-software-group-acquires-virtuagym",
+      "image": null
+    },
     {
       "date": "23.11.2026",
       "type": "news",

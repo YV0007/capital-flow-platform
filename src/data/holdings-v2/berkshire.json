@@ -3,7 +3,7 @@
   "name": "Berkshire Hathaway",
   "ticker": "BRK.A / BRK.B",
   "type": "true holdco",
-  "asOf": "30.11.2026",
+  "asOf": "07.12.2026",
   "tagline": "Berkshire оценён близко к собственной исторической норме (P/B ~1.45x против 10-летней медианы ~1.42x) при рекордном кэше $373.5 млрд и символическом buyback $235 млн — нейтральный по цене сигнал HOLD с покупкой на просадках; ключевые узлы решения — первый полный квартал Greg Abel как CEO, кэш-дрэг под падающую ставку и лучшее в peer-группе страховое ядро (combined ratio 87.1%).",
   "kpis": [
     {
@@ -2080,6 +2080,34 @@
     ]
   },
   "news": [
+    {
+      "date": "01.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Berkshire сообщила о смерти Уоррена Баффета, почётного председателя",
+        "en": "Berkshire announces the passing of Warren Buffett, Chairman Emeritus"
+      },
+      "text": {
+        "ru": "1 декабря 2026 года Berkshire Hathaway объявила, что Уоррен Баффет, почётный председатель (Chairman Emeritus) компании, скончался в возрасте 96 лет. Операционное управление не затронуто: председателем совета директоров является Говард Баффет, главным исполнительным директором (CEO) — Грегори Абель, чьё обращение приложено к релизу. Сам Баффет оставил пост председателя в сентябре 2026 года, сказав тогда, что компания «в надёжных руках». Абель отмечает, что Баффет передал свой пакет акций Berkshire детям — Сьюзи, Говарду и Питеру; память о нём Berkshire и семья почтят на следующем ежегодном собрании акционеров.",
+        "en": "On 1 December 2026 Berkshire Hathaway announced that Warren Buffett, its Chairman Emeritus, had died at the age of 96. Operational control is unaffected: Howard Buffett is Chairman of the Board and Gregory Abel is Chief Executive Officer (CEO), whose tribute is attached to the release. Buffett himself stepped down as Chairman in September 2026, saying at the time that the company was \"in excellent hands\". Abel notes that Buffett entrusted his Berkshire holdings to his children — Susie, Howard and Peter; Berkshire and the family will honour his life at the next annual shareholders' meeting."
+      },
+      "url": "https://berkshirehathaway.com/dec0126.pdf",
+      "image": null
+    },
+    {
+      "date": "01.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Калифорния подала иск к Pilot и Tartan Oil из-за манипуляций ценами на бензин",
+        "en": "California sues Berkshire's Pilot and Tartan Oil over gasoline price manipulation"
+      },
+      "text": {
+        "ru": "1 декабря 2026 года Департамент финансовой защиты и инноваций Калифорнии (DFPI) подал иск против дочерних структур Berkshire Hathaway — Pilot Travel Centers и её трейдингового подразделения Tartan Oil, а также неназванных руководителей; основанием стало обращение Отдела надзора за нефтяным рынком (DPMO). Истец утверждает, что в сентябре 2023 года компании скоординированными заявками и покупками манипулировали оптовым спотовым рынком (spot market) бензина: спотовый спред Южной Калифорнии поднимался до $1,87 за галлон выше национального бенчмарка, а розничные цены превышали средние по стране более чем на $2 за галлон. По оценке штата, ущерб потребителям составил «сотни миллионов долларов»; схема действовала до 27 сентября 2023 года, когда губернатор Ньюсом распорядился о досрочном переходе на зимнюю смесь бензина. Сама Berkshire Hathaway ответчиком не является.",
+        "en": "On 1 December 2026 California's Department of Financial Protection and Innovation (DFPI) filed suit against Berkshire Hathaway subsidiaries Pilot Travel Centers and its trading arm Tartan Oil, plus unnamed executives, acting on a referral from the Division of Petroleum Market Oversight (DPMO). The state alleges that in September 2023 the companies used coordinated bids, offers and purchases to manipulate the wholesale gasoline spot market, pushing the Southern California spot differential to as much as $1.87 per gallon above the national benchmark and retail prices to more than $2 a gallon above the national average. The state puts the cost to consumers in the \"hundreds of millions of dollars\", and says the scheme ran until 27 September 2023, when Governor Newsom ordered an early switch to winter-blend gasoline. Berkshire Hathaway itself is not a defendant."
+      },
+      "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/",
+      "image": null
+    },
     {
       "date": "20.11.2026",
       "type": "news",
