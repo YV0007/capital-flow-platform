@@ -3,7 +3,7 @@
   "name": "Brookfield",
   "ticker": "BN / BAM",
   "type": "asset manager",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "BN — материнская холдинговая компания: доля в BAM плюс накопленная прибыль фондов дают ~59% стоимости активов; рынок держит её с ~35% дисконтом к оценке менеджмента ($66.37 vs ~$43).",
   "about": "Глобальный alt-asset manager: ~$1 трлн под управлением + реальные активы на $175 млрд на балансе.",
   "summary": "Brookfield Corporation (BN) — крупнейший в мире владелец реальной инфраструктуры. Управляет ~$1 трлн через фонды и владеет активами на $175 млрд: электростанции, порты, дата-центры, недвижимость, трубопроводы. 250 000 сотрудников управляют активами напрямую — это оператор, не просто фонд. Комиссии $3.1 млрд/год (+18%). Главные ставки: AI-инфраструктура ($200 млрд pipeline), ядерная энергия (Westinghouse), частный кредит (Oaktree). Торгуется с ~35% дисконтом к оценке менеджмента.",
@@ -3290,6 +3290,48 @@
     }
   ],
   "news": [
+    {
+      "date": "14.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Radiant (Brookfield) и Omantel построят ИИ-дата-центр на $1,5 млрд в Салале",
+        "en": "Brookfield's Radiant and Omantel to build $1.5bn AI data centre in Salalah"
+      },
+      "text": {
+        "ru": "Omantel и Radiant — платформа ИИ-инфраструктуры и портфельная компания Brookfield — объявили о создании консорциума, который вложит более $1,5 млрд в дата-центр мощностью 150 МВт в Салале на юге Омана. В консорциум также вошли OQ Alternative Energy и неназванный оманский суверенный фонд; первая очередь на 50 МВт должна быть введена в 2028 году. Площадка предназначена для обучения и инференса (inference) моделей искусственного интеллекта для клиентов в Омане и странах Залива.",
+        "en": "Omantel and Radiant, the AI infrastructure platform and Brookfield portfolio company, announced a consortium that will invest more than $1.5 billion in a 150MW data centre in Salalah, southern Oman. OQ Alternative Energy and an undisclosed Omani sovereign fund are also part of the consortium, and the first 50MW phase is due online in 2028. The site is designed to host AI training and inference workloads for customers in Oman and across the Gulf."
+      },
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/14/omantel-and-brookfields-radiant-team-up-to-build-15bn-data-centre-in-salalah/",
+      "image": null
+    },
+    {
+      "date": "09.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Brookfield Renewable: упрощение структуры закроется 22 декабря, одобрение 99,7%",
+        "en": "Brookfield Renewable sets December 22 close for simplification; 99.7% approval"
+      },
+      "text": {
+        "ru": "Brookfield Renewable сообщила, что на специальном собрании держатели паёв BEP одобрили упрощение корпоративной структуры примерно 99,7% поданных голосов; акционеры BEPC дали согласие ещё 14 октября 2026 года. Закрытие ожидается 22 декабря 2026 года при условии получения окончательного приказа Верховного суда Британской Колумбии — слушание назначено примерно на 15 декабря. За каждый пай BEP или акцию BEPC держатели получат одну подчинённую голосующую акцию класса A новой BEP Inc., торги которыми под тикером BEP на NYSE и TSX начнутся ориентировочно 24 декабря.",
+        "en": "Brookfield Renewable said BEP unitholders approved the corporate simplification with about 99.7% of votes cast at a special meeting; BEPC shareholders had already approved it on 14 October 2026. Closing is expected on 22 December 2026, subject to a final order from the Supreme Court of British Columbia at a hearing set for on or about 15 December. Holders will receive one Class A subordinate voting share of the new BEP Inc. for each BEP unit or BEPC share, with the shares expected to begin trading under BEP on the NYSE and TSX on or about 24 December."
+      },
+      "url": "https://bep.brookfield.com/press-releases/bep/brookfield-renewable-announces-closing-date-simplification",
+      "image": null
+    },
+    {
+      "date": "07.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Сделка Brookfield по Reliance Worldwide вступила в силу: $3,38 за акцию",
+        "en": "Brookfield's Reliance Worldwide takeover becomes effective at US$3.38 a share"
+      },
+      "text": {
+        "ru": "Reliance Worldwide Corporation (ASX: RWC) подала в ASIC приказы Федерального суда Австралии, утвердившие схему договорённости (scheme of arrangement), по которой 100% обыкновенных акций компании приобретает структура, действующая от имени Brookfield Capital Partners LLC. Схема стала юридически обязывающей для акционеров, а торги акциями RWC на ASX приостановлены с закрытия 7 декабря 2026 года. Акционеры получат вознаграждение в размере US$3,38 денежными средствами за акцию; дата фиксации реестра — 9 декабря, расчёты при завершении сделки (implementation) ожидаются 18 декабря 2026 года. Собрание акционеров одобрило схему 4 декабря.",
+        "en": "Reliance Worldwide Corporation (ASX: RWC) lodged with ASIC the Federal Court of Australia orders approving the scheme of arrangement under which 100% of its ordinary shares will be acquired by a company acting on behalf of Brookfield Capital Partners LLC. The scheme is now legally binding on shareholders, and RWC shares were suspended from ASX trading from the close on 7 December 2026. Shareholders will be paid consideration of US$3.38 in cash per share, with a record date of 9 December and implementation expected on 18 December 2026. Shareholders approved the scheme at a meeting on 4 December."
+      },
+      "url": "https://announcements.asx.com.au/asxpdf/20261207/pdf/077k8cd41gcv5f.pdf",
+      "image": null
+    },
     {
       "date": "03.12.2026",
       "type": "announcement",

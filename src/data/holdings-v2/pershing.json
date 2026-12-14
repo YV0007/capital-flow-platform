@@ -3,7 +3,7 @@
   "name": "Pershing Square",
   "ticker": "PSH LN / PSHD LN",
   "type": "true holdco / closed-end fund",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "Концентрированный активистский хедж-фонд Билла Экмана с бессрочным капиталом: 11 позиций, NAV $74/акц., цена $49 — устойчивый дисконт ~34%.",
   "kpis": [
     {
@@ -1933,6 +1933,48 @@
     ]
   },
   "news": [
+    {
+      "date": "11.12.2026",
+      "type": "dividend",
+      "title": {
+        "ru": "PSH выкупает 13 935 акций по $50,55 при NAV $79,50",
+        "en": "PSH buys back 13,935 shares at $50.55 against NAV of $79.50"
+      },
+      "text": {
+        "ru": "11 декабря Pershing Square Holdings выкупила 13 935 публичных акций — 11 609 на Лондонской бирже (PSH) и 2 326 по линии PSHD — по средней цене $50,55. Обратный выкуп (buyback) проводился против стоимости чистых активов (NAV) в $79,50 / £61,08 на публичную акцию по состоянию на 8 декабря, то есть с дисконтом к NAV (discount to NAV) порядка 36%. После сделки в обращении остаётся 171 850 620 публичных акций, ещё 39 106 130 акций числятся в казначействе (treasury).",
+        "en": "On 11 December Pershing Square Holdings repurchased 13,935 public shares — 11,609 on the London Stock Exchange (PSH) and 2,326 via PSHD — at an average price of $50.55. The buyback was executed against a NAV of $79.50 / £61.08 per public share as of 8 December, a discount of roughly 36%. That leaves 171,850,620 public shares outstanding, with a further 39,106,130 shares held in treasury."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-announces-transactions-in-own-shares-11-december-2026/",
+      "image": null
+    },
+    {
+      "date": "10.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "NAV PSH на 8 декабря — $79,50, с начала года −6,2%",
+        "en": "PSH NAV at 8 December is $79.50, year-to-date −6.2%"
+      },
+      "text": {
+        "ru": "Еженедельная стоимость чистых активов (NAV) Pershing Square Holdings на закрытие 8 декабря 2026 года составила $79,50 / £61,08 на публичную акцию. Доходность с начала года (YTD) ухудшилась до −6,2% против −5,3% по итогам ноября. Фонд продолжает торговаться с заметным дисконтом к NAV (discount to NAV): выкупы на той же неделе проходили по цене около $50,55 за акцию.",
+        "en": "Pershing Square Holdings reported a weekly net asset value (NAV) of $79.50 / £61.08 per public share as of the close on 8 December 2026. The year-to-date return deteriorated to −6.2%, from −5.3% at the end of November. The fund continues to trade at a wide discount to NAV: buybacks that same week were executed at around $50.55 a share."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-releases-regular-weekly-net-asset-value-and-year-to-date-return-as-of-8-december-2026/",
+      "image": null
+    },
+    {
+      "date": "08.12.2026",
+      "type": "dividend",
+      "title": {
+        "ru": "PSH опубликовала календарь дивидендов на 2027 год: $0,1667 в месяц",
+        "en": "PSH publishes 2027 dividend schedule: $0.1667 per share monthly"
+      },
+      "text": {
+        "ru": "Pershing Square Holdings раскрыла календарь дивидендов на 2027 год: ежемесячно по $0,1667 на публичную акцию, двенадцать выплат — с 22 января по 23 декабря 2027 года. Первая отсечка (record date) назначена на 18 декабря 2026 года с выплатой 22 января 2027-го; выплаты идут в долларах, если акционер не выберет фунты до крайнего срока валютной оферты. Каждая выплата обусловлена соблюдением требований платёжеспособности по законодательству Гернси и сохранением совокупного долга ниже трети общей капитализации.",
+        "en": "Pershing Square Holdings released its 2027 dividend schedule: $0.1667 per public share each month, twelve payments running from 22 January to 23 December 2027. The first record date is 18 December 2026, with payment on 22 January 2027; dividends are paid in US dollars unless a shareholder elects sterling by the currency election deadline. Each payment is conditional on the company meeting Guernsey solvency requirements and on total indebtedness staying below one-third of total capitalisation."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-announces-2027-dividend-schedule/",
+      "image": null
+    },
     {
       "date": "03.12.2026",
       "type": "dividend",

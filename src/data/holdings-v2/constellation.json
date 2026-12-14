@@ -3,7 +3,7 @@
   "name": "Constellation Software",
   "ticker": "CSU.TO",
   "type": "serial acquirer",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "Constellation скупает и держит навсегда нишевые vertical market software (VMS) бизнесы, управляя ими децентрализованно; машина работает на собственном денежном потоке — FCFA2S +44% г/г и ~$1,6 млрд развёрнуто за H1'26 на фоне де-рейтинга акции (−42,6% за год) и переходного риска после ухода основателя Mark Leonard.",
   "kpis": [
     {
@@ -2288,6 +2288,34 @@
     ]
   },
   "news": [
+    {
+      "date": "08.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Cultura Technologies (Volaris) купит бизнесы агро- и погодной риск-аналитики",
+        "en": "Constellation's Cultura Technologies to buy agriculture and weather risk intelligence"
+      },
+      "text": {
+        "ru": "8 декабря 2026 года Constellation Software (TSX: CSU) сообщила, что её агропродовольственная группа Cultura Technologies — глобальное подразделение Volaris Group — подписала обязывающее соглашение (definitive agreement) о покупке бизнесов, поставляющих аналитику агро- и погодных рисков. Финансовые условия сделки не раскрыты; названия приобретаемых активов и продавец в релизе также не указаны. Закрытие зависит от обычных предварительных условий, включая получение необходимых регуляторных одобрений. Cultura входит в Volaris — полностью дочернюю структуру Constellation, и сделка продолжает основную стратегию группы по консолидации вертикального рыночного ПО (vertical market software).",
+        "en": "On 8 December 2026 Constellation Software (TSX: CSU) said its Agriculture and Food group, Cultura Technologies — a global division of Volaris Group — had signed a definitive agreement to acquire businesses providing agriculture and weather risk management intelligence. Financial terms were not disclosed, and the release named neither the acquired businesses nor the seller. Closing is subject to customary conditions, including receipt of applicable regulatory approvals. Cultura sits within Volaris, a wholly owned Constellation subsidiary, and the deal continues the group's core strategy of consolidating vertical market software."
+      },
+      "url": "https://www.csisoftware.com/constellation-softwares-cultura-technologies-to-acquire-agriculture-and-weather-risk-management-intelligence-businesses/",
+      "image": null
+    },
+    {
+      "date": "09.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Кристен Карскаллен вошла в совет директоров Constellation Software",
+        "en": "Kristen Carscallen joins Constellation Software's board of directors"
+      },
+      "text": {
+        "ru": "9 декабря 2026 года Constellation Software объявила о назначении Кристен Карскаллен в совет директоров и в его аудиторский комитет. У неё более 35 лет опыта в аудите и сопутствующих услугах (assurance) с фокусом на секторе технологий, медиа и телекоммуникаций: в 2015–2025 годах она была управляющим партнёром KPMG Canada по направлению Audit & Assurance, а в 2011–2015 годах — директором по персоналу KPMG Canada. Карскаллен пришла в KPMG в 1989 году и стала партнёром в 2000-м; она также входит в советы CPA Canada и Ovarian Cancer Canada. Председатель совета Джон Билловитс отметил её профессиональное суждение и умение развивать людей вокруг себя.",
+        "en": "On 9 December 2026 Constellation Software announced the appointment of Kristen Carscallen to its board of directors and to its audit committee. She brings more than 35 years of audit and assurance experience focused on the technology, media and telecommunications sector, having served as KPMG Canada's Managing Partner, Audit & Assurance from 2015 to 2025 and as its Chief Human Resource Officer from 2011 to 2015. Carscallen joined KPMG in 1989 and became a partner in 2000; she also serves as a director of CPA Canada and Ovarian Cancer Canada. Board chairman John Billowits praised her judgment and her track record of developing the people around her."
+      },
+      "url": "https://www.csisoftware.com/constellation-software-inc-announces-appointment-of-kristen-carscallen-to-its-board-of-directors/",
+      "image": null
+    },
     {
       "date": "02.12.2026",
       "type": "news",

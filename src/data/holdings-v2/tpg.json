@@ -3,7 +3,7 @@
   "name": "TPG Inc",
   "ticker": "TPG",
   "type": "asset manager",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "> Публичный alternative asset manager с $306.2B AUM (31.03.2026); доход всё больше опирается на предсказуемые management fees — LTM FRE впервые перешёл $1B при FRE margin 44% за квартал. Решение по позиции опирается на устойчивость fee-базы в Credit ($95.2B, +30% г/г), исполнение fundraise-таргета >$50B/2026 и переход на нового CFO в момент жёсткого guidance.",
   "kpis": [
     {
@@ -2325,6 +2325,62 @@
     }
   ],
   "news": [
+    {
+      "date": "11.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "TPG Real Estate купит 179 медицинских объектов Chiron; 1-й этап — $1,08 млрд",
+        "en": "TPG Real Estate to buy Chiron's 179 medical office properties; phase 1 at $1.08bn"
+      },
+      "text": {
+        "ru": "11 декабря 2026 года Chiron Real Estate подписала два договора купли-продажи с новой структурой под контролем аффилированного лица TPG Real Estate о продаже портфеля из 179 амбулаторных медицинских объектов и мезонинных кредитов (mezzanine loans) на 4,8 млн долларов. Сделка разбита на два этапа: первый охватывает 153 объекта и два мезонинных кредита с чистой ценой 1 080 750 000 долларов, второй — до 26 объектов на сумму до 119 250 000 долларов. Оплата первого этапа — денежными средствами за вычетом стоимости неконтролирующей миноритарной доли в капитале покупателя, которую получит аффилированное лицо Chiron; второй этап оплачивается полностью деньгами. Закрытие первого этапа запланировано на 29 января 2027 года, второго — на 30 сентября 2027 года.",
+        "en": "On 11 December 2026 Chiron Real Estate signed two purchase and sale agreements with a newly formed entity controlled by an affiliate of TPG Real Estate, covering 179 outpatient medical office properties and $4.8 million of mezzanine loans. The sale runs in two phases: phase 1 covers 153 properties plus two mezzanine loans at a net purchase price of $1,080,750,000, and phase 2 covers up to 26 further properties for up to $119,250,000. Phase 1 is payable in cash less the value of a non-controlling minority equity interest in the purchaser issued to a Chiron affiliate, while phase 2 is all cash. Phase 1 is expected to close on 29 January 2027 and phase 2 on 30 September 2027."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/0001533615/000162828026078520/xrn-20261211.htm",
+      "image": null
+    },
+    {
+      "date": "09.12.2026",
+      "type": "insider",
+      "title": {
+        "ru": "TPG выходит из Troon: Clearlake Capital инвестирует в оператора гольф-клубов",
+        "en": "TPG exits Troon as Clearlake Capital makes growth investment in golf operator"
+      },
+      "text": {
+        "ru": "9 декабря 2026 года Clearlake Capital объявила о стратегической инвестиции роста в Troon — мирового лидера в управлении гольф-полями и клубным гостеприимством. В рамках сделки TPG и Leonard Green & Partners полностью выходят из своих инвестиций; TPG вошла в капитал Troon в 2021 году. Финансовые условия сделки не раскрываются.",
+        "en": "On 9 December 2026 Clearlake Capital announced a strategic growth investment in Troon, the global leader in golf and club hospitality. As part of the transaction TPG and Leonard Green & Partners will exit their investments; TPG first backed Troon in 2021. Financial terms of the transaction were not disclosed."
+      },
+      "url": "https://www.tpg.com/news/clearlake-capital-to-make-strategic-growth-investment-in-troon-the-global-leader-in-golf-and-club-hospitality/",
+      "image": null
+    },
+    {
+      "date": "08.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "TPG подтвердила прогноз: свыше $55 млрд привлечённого капитала за 2026 год",
+        "en": "TPG reaffirms guidance of over $55bn in total capital raised for 2026"
+      },
+      "text": {
+        "ru": "8 декабря 2026 года на конференции Goldman Sachs 2026 Financial Services Conference представитель TPG ошибочно заявил, что компания рассчитывает привлечь 26 млрд долларов в кредитном классе активов по итогам 2026 года. В тот же день TPG подала форму 8-K в рамках Regulation FD, назвав это высказывание «непреднамеренным и некорректным». Компания подчеркнула, что ранее данный ориентир — более 55 млрд долларов совокупно привлечённого капитала (total capital raised) за 2026 год — остаётся в силе.",
+        "en": "At the Goldman Sachs 2026 Financial Services Conference on 8 December 2026, a TPG executive incorrectly said the firm expected to raise $26 billion across its credit asset class for full-year 2026. TPG furnished a Form 8-K the same day under Regulation FD, calling the remark \"an inadvertent and incorrect statement\". The firm stressed that its previously issued guidance of more than $55 billion in total capital raised for full-year 2026 is unchanged."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1880661/000188066126000067/tpg-20261208.htm",
+      "image": null
+    },
+    {
+      "date": "07.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "TPG и CPP Investments покупают контрольную долю в ParetoHealth",
+        "en": "TPG and CPP Investments to acquire majority stake in ParetoHealth"
+      },
+      "text": {
+        "ru": "7 декабря 2026 года TPG и канадский пенсионный фонд CPP Investments заключили обязывающее соглашение о покупке контрольной доли в ParetoHealth — провайдере самофинансируемых медицинских программ (self-funded health benefits) для малого и среднего бизнеса. Компания обслуживает свыше 4 000 работодателей и более 1,3 млн застрахованных, управляя медицинскими расходами на 8,4 млрд долларов. Существующий инвестор Warburg Pincus сохраняет долю, Great Hill Partners делает новую значительную инвестицию, основатели также остаются в капитале. Закрытие ожидается в первом квартале 2027 года; активы TPG под управлением (AUM) составляют 346 млрд долларов.",
+        "en": "On 7 December 2026 TPG and Canadian pension fund CPP Investments signed a definitive agreement to acquire a majority stake in ParetoHealth, a provider of self-funded health benefits for small and mid-sized employers. ParetoHealth serves more than 4,000 employers covering over 1.3 million lives and manages $8.4 billion of healthcare spend. Existing investor Warburg Pincus remains invested, Great Hill Partners is making a significant new investment, and the founders stay in the cap table. The deal is expected to close in the first quarter of 2027; TPG reports $346 billion in assets under management."
+      },
+      "url": "https://www.tpg.com/news/paretohealth-announces-new-investment-from-tpg-and-cpp-investments/",
+      "image": null
+    },
     {
       "date": "03.12.2026",
       "type": "announcement",

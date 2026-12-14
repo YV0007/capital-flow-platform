@@ -3,7 +3,7 @@
   "name": "SoftBank Group",
   "ticker": "9984.T · SFTBY",
   "type": "vision-fund holdco",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "SBG — инвестиционный холдинг, чья equity value of holdings на ~76% сосредоточена в Arm (¥19.15T, консолидирован) и Vision Fund 2 (¥17.19T, внутри доминирует OpenAI); акция торгуется с дисконтом ~49% к raw NAV/share ¥7,029, а возможный перенос OpenAI IPO на 2027 — live-катализатор, склоняющий решение к hold до прояснения сроков IPO и рефинанса $40B bridge loan.",
   "kpis": [
     {
@@ -3172,6 +3172,48 @@
     ]
   },
   "news": [
+    {
+      "date": "11.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "SoftBank купил и быстро продал дата-центровую SkyVault из-за связей с Megaspeed",
+        "en": "SoftBank bought then quickly sold data-center firm SkyVault over Megaspeed link"
+      },
+      "text": {
+        "ru": "The Wall Street Journal сообщила 11 декабря, что SoftBank Group приобрела, а затем быстро продала компанию в сфере дата-центров SkyVault. По данным издания, ссылающегося на осведомлённые источники, группа вышла из актива, обеспокоившись возможными связями с Элис Хуанг, бывшим топ-менеджером Megaspeed. Reuters, передавшее это сообщение, отметило, что не смогло оперативно подтвердить информацию.",
+        "en": "The Wall Street Journal reported on 11 December that SoftBank Group bought and then quickly sold data-center company SkyVault. Citing people familiar with the matter, the paper said the group exited after becoming concerned about potential connections to Alice Huang, a former Megaspeed executive. Reuters, relaying the report, said it could not immediately verify it."
+      },
+      "url": "https://ca.finance.yahoo.com/news/softbank-sold-data-center-startup-045940028.html",
+      "image": null
+    },
+    {
+      "date": "09.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Спред бессрочной облигации SoftBank — рекордные 1609 б.п.",
+        "en": "SoftBank perpetual bond spread widens to a record 1,609bp"
+      },
+      "text": {
+        "ru": "Премия к доходности казначейских облигаций США по бессрочной субординированной бумаге SoftBank Group объёмом $1,75 млрд расширилась 9 декабря примерно до 1609 базисных пунктов — рекордное значение. За неделю спред вырос более чем на 500 б.п. Купон бумаги — 6,875%, срока погашения у неё нет, а спред считается исходя из выкупа в первую дату колла (call) в июле 2027 года; рынок сомневается, что SoftBank выкупит бумагу в этот срок. Отказ от колла запускает повышение купона. Bloomberg связывает напряжение с опасениями по поводу долговой нагрузки от ИИ-инвестиций группы.",
+        "en": "The extra yield over Treasuries demanded on SoftBank Group's $1.75 billion dollar perpetual subordinated note widened to about 1,609 basis points on 9 December, a record. The spread blew out by more than 500 basis points in a single week. The note carries a 6.875% coupon and has no maturity, and the spread is calculated assuming redemption at its first call date in July 2027 — a call the market increasingly doubts SoftBank will exercise. Skipping it triggers a step-up in the coupon. Bloomberg attributes the strain to concerns over the financial burden of the group's AI investments."
+      },
+      "url": "https://news.bloomberglaw.com/bankruptcy-law/softbank-perpetual-bond-spread-hits-high-on-redemption-concerns",
+      "image": null
+    },
+    {
+      "date": "05.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "CDS SoftBank — 585 б.п., максимум с августа 2009 года",
+        "en": "SoftBank five-year CDS hits 585bp, highest since August 2009"
+      },
+      "text": {
+        "ru": "Пятилетний кредитный дефолтный своп (CDS) на долг SoftBank Group расширился примерно до 585 базисных пунктов по состоянию на 6:30 утра 5 декабря в Токио — максимум с августа 2009 года, по данным Bloomberg. Планку в 500 б.п. показатель преодолел 25 ноября. Спред розничной облигации с купоном 4,75% и погашением в 2033 году к японским госбумагам расширился 4 декабря примерно до 236 б.п. — максимум с момента размещения в сентябре. Акции группы потеряли около 60% от июньского пика на фоне сообщений, что выручка OpenAI в годовом выражении застряла на $50 млрд в конце ноября — почти на 20% ниже внутреннего ориентира компании на четвёртый квартал.",
+        "en": "The five-year credit default swap on SoftBank Group debt widened to about 585 basis points as of 6:30 a.m. in Tokyo on 5 December, the highest since August 2009, according to Bloomberg-compiled data. The spread had already passed 500 basis points on 25 November. The spread over Japanese government bonds on SoftBank's 4.75% retail bond due 2033 widened to roughly 236 basis points on 4 December, its widest since the September issuance. The shares are down about 60% from their June peak after reports that OpenAI's annualised revenue was stuck at $50 billion at the end of November, nearly 20% below the company's internal fourth-quarter outlook."
+      },
+      "url": "https://finance.yahoo.com/technology/ai/articles/softbank-credit-risk-hits-highest-015016377.html",
+      "image": null
+    },
     {
       "date": "04.12.2026",
       "type": "news",

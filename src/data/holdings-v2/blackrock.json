@@ -3,7 +3,7 @@
   "name": "BlackRock",
   "ticker": "BLK",
   "type": "asset manager",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "BlackRock — крупнейший в мире asset manager ($13.89 трлн AUM): доход — комиссии с управляемых активов, экономику делают iShares ETF (44% base fees) и высокомаржинальные private markets после GIP/HPS/Preqin. Решение hold/add/cut держится на конверсии рекордных притоков ($744 млрд LTM) в base/performance fees при as-adjusted марже >45%; акция при этом у 52-недельного минимума и ниже исторической forward P/E.",
   "kpis": [
     {
@@ -2689,6 +2689,34 @@
     ]
   },
   "news": [
+    {
+      "date": "14.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "GIP (BlackRock) вложит ~$2,5 млрд в энергоактивы Rio Tinto в Канаде",
+        "en": "GIP (BlackRock) to put ~$2.5bn into Rio Tinto's Canadian power assets"
+      },
+      "text": {
+        "ru": "В годовом обновлении для инвесторов от 14 декабря Rio Tinto сообщила о подписанном соглашении об эксклюзивности с согласованными ключевыми условиями с Global Infrastructure Partners (GIP), инфраструктурным подразделением BlackRock. GIP предоставит ориентировочно около $2,5 млрд авансом через финансовый инструмент, выпускаемый британской структурой, доходность по которому привязана к выплатам от генерирующих активов в Британской Колумбии (Канада). Сами активы не передаются: Rio Tinto сохраняет владение, эксплуатацию и контроль. Вместе со сделкой с IFM Investors на ~$3,5 млрд по энергоинфраструктуре в Пилбаре две транзакции должны принести около $6 млрд, закрытие ожидается в 2027 году.",
+        "en": "In its 14 December year-end investor update, Rio Tinto said it had signed an exclusivity agreement with agreed key terms with Global Infrastructure Partners (GIP), BlackRock's infrastructure arm. GIP would provide indicative upfront proceeds of about $2.5bn through a financial instrument issued by a UK entity, with returns linked to distributions from power generation assets in British Columbia, Canada. No underlying assets change hands — Rio Tinto keeps ownership, operation and control. Together with a roughly $3.5bn IFM Investors deal on Pilbara power infrastructure, the two transactions are expected to raise about $6bn, with completion anticipated in 2027."
+      },
+      "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+      "image": null
+    },
+    {
+      "date": "10.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Токенизированный фонд BlackRock BUIDL запущен на ADI Chain в Абу-Даби",
+        "en": "BlackRock's tokenized BUIDL fund goes live on Abu Dhabi's ADI Chain"
+      },
+      "text": {
+        "ru": "10 декабря фонд BlackRock USD Institutional Digital Liquidity Fund (BUIDL), токенизированный компанией Securitize, начал работу на ADI Chain — блокчейне, развиваемом абу-дабийским ADI Foundation. Фонд инвестирует в денежные средства, казначейские векселя США и соглашения РЕПО, а его паи выпускаются и передаются в виде цифровых токенов. Запуск стал опорным проектом меморандума о взаимопонимании, подписанного BlackRock и ADI Foundation в декабре 2025 года. «Токенизация способна со временем сделать финансовые рынки более эффективными, доступными и связанными», — заявил Тони Ашраф, глава направления технологий, операций и цифровых активов BlackRock на Ближнем Востоке и в Африке.",
+        "en": "On 10 December BlackRock's USD Institutional Digital Liquidity Fund (BUIDL), tokenized by Securitize, went live on ADI Chain, the blockchain built by Abu Dhabi's ADI Foundation. The fund invests in cash, US Treasury bills and repurchase agreements, and its shares are issued and transferred as digital tokens. The launch is the anchor project under a memorandum of understanding BlackRock and the ADI Foundation signed in December 2025. \"Tokenization has the potential to make financial markets more efficient, accessible and connected over time,\" said Tony Ashraf, BlackRock's Head of Technology, Operations and Digital Assets for the Middle East and Africa."
+      },
+      "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+      "image": null
+    },
     {
       "date": "03.12.2026",
       "type": "announcement",

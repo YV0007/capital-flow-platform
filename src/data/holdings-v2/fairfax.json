@@ -3,7 +3,7 @@
   "name": "Fairfax Financial",
   "ticker": "FFH.TO",
   "type": "true holdco",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "Канадский страховой холдинг (страхование имущества и ответственности и перестрахование) с долгосрочным портфелем value-инвестиций; 2025 — рекордный год (net earnings $4.77B, combined ratio 93.0%, BVPS $1,260.19), но акция переоценилась с дисконта к book (0.74x в 2021) до премии ~1.4–1.5x USD — основной re-rating уже позади, при key-person риске (Watsa, 75 лет) и ускорившемся buyback.",
   "kpis": [
     {
@@ -2328,6 +2328,20 @@
     }
   ],
   "news": [
+    {
+      "date": "12.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Оттава оценила покупку IDBI Bank в ~$8,2 млрд — в списке итогов визита Моди",
+        "en": "Ottawa puts Fairfax's IDBI Bank purchase at ~$8.2bn in Modi visit deliverables"
+      },
+      "text": {
+        "ru": "12 декабря канцелярия премьер-министра Канады опубликовала перечень договорённостей по итогам визита Нарендры Моди: в разделе коммерческих соглашений и инвестиций (28 позиций) указано, что Fairfax India ведёт приобретение контрольного пакета IDBI Bank стоимостью около $8,2 млрд. Оттава называет сделку «одной из крупнейших канадских инвестиций в индийский финансовый сектор»; формулировка «ведёт приобретение» (is pursuing) подтверждает, что закрытие пока не состоялось. В том же документе стороны объявили о завершении переговоров по всеобъемлющему соглашению об экономическом партнёрстве (CEPA) с целью подписания в 2027 году.",
+        "en": "On 12 December the Office of the Prime Minister of Canada published the list of deliverables from Narendra Modi's visit: its commercial agreements and investments section, 28 items in all, states that Fairfax India is pursuing a majority acquisition of IDBI Bank valued at approximately $8.2 billion. Ottawa calls it one of the largest Canadian investments in India's financial services sector, and the wording \"is pursuing\" confirms the deal has not yet closed. The same document records that the two sides concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA), with a target of signing in 2027."
+      },
+      "url": "https://www.pm.gc.ca/en/news/backgrounders/2026/12/12/factsheet-deliverables-announced-during-visit-prime-minister-modi",
+      "image": null
+    },
     {
       "date": "03.12.2026",
       "type": "news",

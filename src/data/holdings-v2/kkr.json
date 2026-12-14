@@ -3,7 +3,7 @@
   "name": "KKR & Co",
   "ticker": "KKR",
   "type": "asset manager",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "Глобальный alternative asset manager (AUM $757.9B): комиссионная база растёт (FRE +14% LTM, margin 69%), но ANI вырос лишь +5% из-за переноса монетизаций — это проблема тайминга окна выходов, не базы; акция −41% от пика, оба Co-CEO докупали на просадке.",
   "kpis": [
     {
@@ -2618,6 +2618,34 @@
     ]
   },
   "news": [
+    {
+      "date": "10.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Прогноз KKR на 2027: S&P 500 около 8200 и замедление прибыли до 15%",
+        "en": "KKR's 2027 outlook: S&P 500 near 8,200, earnings growth slowing to 15%"
+      },
+      "text": {
+        "ru": "10 декабря 2026 года KKR опубликовал глобальный макропрогноз на 2027 год под заголовком «From Escalator to Staircase» за авторством Генри Маквея, инвестиционного директора по балансу фирмы и главы команды глобальной макростратегии и распределения активов (GMAA). Команда ожидает замедления роста прибыли на акцию (EPS) индекса S&P 500 до 15% в 2027 году при консенсусе около 20% и далее до 9% в 2028-м против консенсуса почти в 15%. Ориентир по S&P 500 на конец 2027 года — приблизительно 8200 пунктов. KKR также закладывает ещё два повышения ставки ФРС в первом полугодии 2027 года.",
+        "en": "On 10 December 2026 KKR published its 2027 Global Macro Outlook, \"From Escalator to Staircase,\" written by Henry McVey, CIO of KKR's Balance Sheet and Head of Global Macro and Asset Allocation (GMAA). The team sees S&P 500 EPS growth slowing to 15% in 2027, against a consensus of about 20%, and easing further to 9% in 2028, versus consensus of nearly 15%. Its year-end 2027 S&P 500 target is approximately 8,200. KKR also expects two more Fed hikes in the first half of 2027."
+      },
+      "url": "https://media.kkr.com/news-details/?news_id=9f44d693-d20d-486c-b3fb-45e52d62c6cf",
+      "image": null
+    },
+    {
+      "date": "08.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Capital Group и KKR готовят мультиактивный фонд Private Markets+",
+        "en": "Capital Group and KKR to launch multi-asset fund Private Markets+"
+      },
+      "text": {
+        "ru": "Capital Group и KKR объявили о новом этапе стратегического партнёрства — интервальном фонде (interval fund) Capital Group KKR Private Markets+, который объединит прямые инвестиции, частный кредит и реальные активы, включая инфраструктуру, в одном продукте. Регистрационное заявление подано в SEC, запуск в США ожидается к лету 2027 года при условии прохождения регуляторной проверки. Capital Group, управляющая активами на $3,5 трлн по состоянию на 30 сентября 2026 года, выступит инвестиционным советником и профессиональным аллокатором, отвечая за построение портфеля и управление ликвидностью. Это четвёртый американский интервальный фонд в рамках партнёрства, начатого в 2024 году.",
+        "en": "Capital Group and KKR announced the next stage of their strategic partnership: Capital Group KKR Private Markets+, a multi-asset interval fund combining private equity, private credit and real assets including infrastructure in a single vehicle. A registration statement has been filed with the SEC and the fund is expected to launch in the US by summer 2027, subject to regulatory review. Capital Group, which managed $3.5 trillion as of 30 September 2026, will act as investment adviser and professional allocator, handling portfolio construction and liquidity management. It is the fourth US interval fund under the partnership, which began in 2024."
+      },
+      "url": "https://www.capitalgroup.com/about-us/news-room/capital-group-kkr-expand-partnership-with-new-fund-offering-multiple-private-market-exposures-in-a-single-solution.html",
+      "image": null
+    },
     {
       "date": "04.12.2026",
       "type": "news",

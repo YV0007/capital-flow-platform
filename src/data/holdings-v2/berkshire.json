@@ -3,7 +3,7 @@
   "name": "Berkshire Hathaway",
   "ticker": "BRK.A / BRK.B",
   "type": "true holdco",
-  "asOf": "07.12.2026",
+  "asOf": "14.12.2026",
   "tagline": "Berkshire оценён близко к собственной исторической норме (P/B ~1.45x против 10-летней медианы ~1.42x) при рекордном кэше $373.5 млрд и символическом buyback $235 млн — нейтральный по цене сигнал HOLD с покупкой на просадках; ключевые узлы решения — первый полный квартал Greg Abel как CEO, кэш-дрэг под падающую ставку и лучшее в peer-группе страховое ядро (combined ratio 87.1%).",
   "kpis": [
     {
@@ -2080,6 +2080,34 @@
     ]
   },
   "news": [
+    {
+      "date": "12.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Совет Berkshire готовился к давлению активистов: под вопросом $357 млрд кэша",
+        "en": "Berkshire's board braced for activist pressure over its $357 billion cash pile"
+      },
+      "text": {
+        "ru": "12 декабря CNBC со ссылкой на The Wall Street Journal сообщил, что совет директоров Berkshire Hathaway ещё до смерти Уоррена Баффета обсуждал риск появления инвестора-активиста (activist investor), который потребует стратегических перемен и иного распоряжения денежной подушкой в $357 млрд. Сценарий прорабатывали вместе с самим Баффетом и гендиректором Грегом Абелем: совет не ждёт быстрых успехов активистов, но предупредил, что «любая агитация способна создать шум и отвлечь внимание в деликатный момент». Семья Баффета контролирует около 30% голосов, однако почти все эти акции должны отойти благотворительным фондам к 2034 году, и защитный блок будет размываться.",
+        "en": "CNBC reported on 12 December, citing The Wall Street Journal, that Berkshire Hathaway's board had discussed — even before Warren Buffett's death — the risk of an activist investor pressing for strategic change and for different uses of the company's $357 billion cash pile. Directors worked through the scenario with Buffett himself and CEO Greg Abel: the board does not expect activists to achieve much quickly, but warned that \"any agitation could create noise and distractions at a delicate moment.\" The Buffett family controls about 30% of the voting power, yet nearly all of those shares are due to pass to charitable foundations by 2034, so that protective bloc will dilute."
+      },
+      "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+      "image": null
+    },
+    {
+      "date": "09.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Говард Баффет, председатель Berkshire, вновь вошёл в совет директоров Coca-Cola",
+        "en": "Howard Buffett, Berkshire's chairman, rejoins the Coca-Cola board of directors"
+      },
+      "text": {
+        "ru": "9 декабря 2026 года Coca-Cola сообщила об избрании Говарда Г. Баффета в совет директоров — с вступлением в силу немедленно. Баффет возглавил совет директоров Berkshire Hathaway в сентябре, сменив отца, Уоррена Баффета, и входит в совет компании с 1992 года. В совете Coca-Cola он уже работал с конца 2010 по 2017 год; Berkshire остаётся крупнейшим в мире держателем акций Coca-Cola. Исполнительный председатель Джеймс Квинси заявил, что Баффет «глубоко знает наш бизнес и обеспечит бесценное руководство в качестве директора».",
+        "en": "Coca-Cola said on 9 December 2026 that it had elected Howard G. Buffett to its board of directors, effective immediately. Buffett became chairman of Berkshire Hathaway in September, succeeding his father, Warren Buffett, and has served on Berkshire's board since 1992. He previously sat on Coca-Cola's board from late 2010 to 2017; Berkshire remains the single-largest owner of Coca-Cola stock in the world. Executive Chairman James Quincey said Buffett \"has deep experience in our business and will provide invaluable guidance as a director.\""
+      },
+      "url": "https://www.coca-colacompany.com/media-center/howard-g-buffett-to-rejoin-board-of-directors-of-the-coca-cola-company",
+      "image": null
+    },
     {
       "date": "01.12.2026",
       "type": "news",
