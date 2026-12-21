@@ -3,7 +3,7 @@
   "name": "Constellation Software",
   "ticker": "CSU.TO",
   "type": "serial acquirer",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "Constellation скупает и держит навсегда нишевые vertical market software (VMS) бизнесы, управляя ими децентрализованно; машина работает на собственном денежном потоке — FCFA2S +44% г/г и ~$1,6 млрд развёрнуто за H1'26 на фоне де-рейтинга акции (−42,6% за год) и переходного риска после ухода основателя Mark Leonard.",
   "kpis": [
     {
@@ -2288,6 +2288,34 @@
     ]
   },
   "news": [
+    {
+      "date": "21.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Volaris подписала обязывающее соглашение о покупке Janison Education",
+        "en": "Volaris signs a binding deed to acquire Janison Education Group"
+      },
+      "text": {
+        "ru": "21 декабря 2026 года Janison Education Group (ASX: JAN) подала на Австралийскую фондовую биржу обязывающее Scheme Implementation Deed с Volaris Education Australia — структурой операционной группы Volaris, входящей в Constellation Software. Сделка оформляется как схема договорённости (scheme of arrangement) на 100% акций и требует одобрения акционеров и регуляторов; акционерам будет разослан scheme booklet. Финансовые условия в опубликованном резюме объявления не раскрыты.",
+        "en": "On 21 December 2026 Janison Education Group (ASX: JAN) lodged with the Australian Securities Exchange a binding Scheme Implementation Deed with Volaris Education Australia, an entity of the Volaris operating group within Constellation Software. The transaction is structured as a scheme of arrangement over 100% of the shares and requires both shareholder and regulatory approval, with a scheme booklet to be sent to shareholders. Financial terms are not disclosed in the published summary of the announcement."
+      },
+      "url": "https://6ix.com/news/scheme-implementation-deed-with-volaris-education-australia",
+      "image": null
+    },
+    {
+      "date": "18.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Lumine Group назначила Тони Гарсию президентом и операционным директором",
+        "en": "Lumine Group names Tony Garcia President and COO from 1 January 2027"
+      },
+      "text": {
+        "ru": "18 декабря 2026 года Lumine Group объявила о назначении Тони Гарсии президентом и операционным директором (COO) с 1 января 2027 года. Гарсия работает в компании с 2017 года и за девять лет прошёл через последовательно растущие руководящие роли. Генеральный директор Дэвид Найланд отметил, что компания рада видеть Гарсию в расширенной руководящей роли.",
+        "en": "On 18 December 2026 Lumine Group announced the appointment of Tony Garcia as President and Chief Operating Officer (COO), effective 1 January 2027. Garcia has been with the company since 2017 and has moved through progressively senior leadership roles over the past nine years. Chief executive David Nyland said the company is excited to have Garcia take on the expanded leadership role."
+      },
+      "url": "https://6ix.com/news/lumine-group-inc-announces-new-appointment-president-and-coo",
+      "image": null
+    },
     {
       "date": "08.12.2026",
       "type": "news",

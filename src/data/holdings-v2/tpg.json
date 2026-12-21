@@ -3,7 +3,7 @@
   "name": "TPG Inc",
   "ticker": "TPG",
   "type": "asset manager",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "> Публичный alternative asset manager с $306.2B AUM (31.03.2026); доход всё больше опирается на предсказуемые management fees — LTM FRE впервые перешёл $1B при FRE margin 44% за квартал. Решение по позиции опирается на устойчивость fee-базы в Credit ($95.2B, +30% г/г), исполнение fundraise-таргета >$50B/2026 и переход на нового CFO в момент жёсткого guidance.",
   "kpis": [
     {
@@ -2325,6 +2325,48 @@
     }
   ],
   "news": [
+    {
+      "date": "18.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "BILL подала предварительный proxy по выкупу TPG за $63,25 за акцию",
+        "en": "BILL files its preliminary merger proxy for the $63.25-a-share TPG buyout"
+      },
+      "text": {
+        "ru": "18 декабря 2026 года BILL Holdings подала в SEC предварительное заявление для голосования акционеров (PREM14A) по сделке о выкупе компании фондами TPG: $63,25 деньгами за акцию без процентов, за вычетом необходимых налоговых удержаний. Покупателем выступает Blizzard Borrower 2026, Inc. — делавэрская компания, аффилированная с фондами под управлением структур TPG; Corpay становится прямым или косвенным инвестором в капитал покупателя и обязалась внести до около $992 млн. Комиссия за расторжение со стороны BILL составляет $180,51 млн и распределяется между TPG X Management, LLC (66%) и Corpay (34%), встречная комиссия покупателя в пользу BILL — $421,18 млн. Дата специального собрания акционеров в документе пока не проставлена.",
+        "en": "On 18 December 2026 BILL Holdings filed a preliminary merger proxy statement (PREM14A) with the SEC for its take-private by TPG funds at $63.25 in cash per share, without interest and subject to required tax withholding. The acquirer is Blizzard Borrower 2026, Inc., a Delaware corporation affiliated with funds managed by TPG affiliates; Corpay will be a direct or indirect investor in Parent and has committed up to about $992 million of equity financing. BILL's termination fee is $180.51 million, payable 66% to TPG X Management, LLC and 34% to Corpay, while the parent termination fee payable to BILL is $421.18 million. The date of the special meeting is still a blank placeholder in the filing."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/0001786352/000119312526502188/d194889dprem14a.htm",
+      "image": null
+    },
+    {
+      "date": "17.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Акционеры Cherry Hill одобрили слияние с TPG Mortgage Investment Trust",
+        "en": "Cherry Hill stockholders approve the merger with TPG Mortgage Investment Trust"
+      },
+      "text": {
+        "ru": "17 декабря 2026 года акционеры Cherry Hill Mortgage Investment Corporation (NYSE: CHMI) на возобновлённом специальном собрании одобрили слияние с TPG Mortgage Investment Trust (NYSE: MITT). Результаты предварительные и подлежат окончательной сертификации независимым инспектором голосования. Закрытие сделки ожидается в понедельник, 21 декабря 2026 года; среди факторов риска в релизе по-прежнему указано получение необходимого одобрения от акционеров MITT. Внешним управляющим MITT выступает AG REIT Management, LLC.",
+        "en": "On 17 December 2026 stockholders of Cherry Hill Mortgage Investment Corporation (NYSE: CHMI) approved its merger with TPG Mortgage Investment Trust (NYSE: MITT) at a reconvened special meeting. The results are preliminary and remain subject to final certification by the independent inspector of elections. Closing is expected on Monday, 21 December 2026, though the release still lists securing the necessary stockholder approval from MITT's stockholders among its forward-looking risks. MITT's external manager is AG REIT Management, LLC."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/0001571776/000114036126048584/ef20088101_ex99-1.htm",
+      "image": null
+    },
+    {
+      "date": "16.12.2026",
+      "type": "insider",
+      "title": {
+        "ru": "Databricks привлекла $4 млрд во главе с TPG при оценке $236 млрд",
+        "en": "Databricks raises $4bn led by TPG at a $236bn valuation"
+      },
+      "text": {
+        "ru": "16 декабря 2026 года TPG сообщила, что возглавила раунд стратегического финансирования Databricks на $4 млрд при оценке компании в $236 млрд. Со-лидерами раунда выступили Clearlake, J.P. Morgan Asset Management и T. Rowe Price. Databricks вышла на выручку в годовом выражении (revenue run-rate) $8 млрд, прибавляя более 70% год к году.",
+        "en": "On 16 December 2026 TPG said it had led a $4 billion strategic funding round in Databricks at a $236 billion valuation, co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price. Databricks has surpassed an $8 billion revenue run-rate, growing more than 70% year over year."
+      },
+      "url": "https://www.tpg.com/news-and-insights/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year-over-year",
+      "image": null
+    },
     {
       "date": "11.12.2026",
       "type": "news",

@@ -3,7 +3,7 @@
   "name": "Brookfield",
   "ticker": "BN / BAM",
   "type": "asset manager",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "BN — материнская холдинговая компания: доля в BAM плюс накопленная прибыль фондов дают ~59% стоимости активов; рынок держит её с ~35% дисконтом к оценке менеджмента ($66.37 vs ~$43).",
   "about": "Глобальный alt-asset manager: ~$1 трлн под управлением + реальные активы на $175 млрд на балансе.",
   "summary": "Brookfield Corporation (BN) — крупнейший в мире владелец реальной инфраструктуры. Управляет ~$1 трлн через фонды и владеет активами на $175 млрд: электростанции, порты, дата-центры, недвижимость, трубопроводы. 250 000 сотрудников управляют активами напрямую — это оператор, не просто фонд. Комиссии $3.1 млрд/год (+18%). Главные ставки: AI-инфраструктура ($200 млрд pipeline), ядерная энергия (Westinghouse), частный кредит (Oaktree). Торгуется с ~35% дисконтом к оценке менеджмента.",
@@ -3290,6 +3290,34 @@
     }
   ],
   "news": [
+    {
+      "date": "17.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Brookfield даёт Sharon AI до $400 млн под 12,67% и залог активов",
+        "en": "Brookfield lends Sharon AI up to $400m at 12.67%, secured on its assets"
+      },
+      "text": {
+        "ru": "Фонды, принадлежащие или подконтрольные Brookfield Infrastructure Group, открыли SAI AU No. 2 Pty Ltd — австралийской структуре SharonAI Holdings — две кредитные линии: Facility A до $150 млн и Facility B до $250 млн, суммарно до $400 млн. Ставка фиксированная, 12,67% годовых с ежемесячной выплатой процентов, при просрочке добавляется ещё 2,00% годовых; каждая линия гасится через 36 месяцев после финансового закрытия. Обеспечением выступают практически все активы заёмщика и его непосредственной материнской компании, включая залог 100% долей и права по проектным счетам и ключевым контрактам. Сделка раскрыта в форме 8-K с датой наиболее раннего события 17 декабря 2026 года.",
+        "en": "Funds owned or controlled by Brookfield Infrastructure Group have provided SAI AU No. 2 Pty Ltd, an Australian subsidiary of SharonAI Holdings, with two credit lines: Facility A of up to $150 million and Facility B of up to $250 million, for up to $400 million in total. Both carry a fixed rate of 12.67% a year, paid monthly in arrears, with a further 2.00% on overdue amounts, and each matures 36 months after financial close. The facilities are secured by substantially all assets of the borrower and its immediate holding company, including security over 100% of the borrower's equity and over project bank accounts and material project contracts. The loan was disclosed in a Form 8-K reporting an earliest event date of 17 December 2026."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/form8-k.htm",
+      "image": null
+    },
+    {
+      "date": "15.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Brookfield опубликовал инвестиционный прогноз на 2027 год",
+        "en": "Brookfield publishes its 2027 Investment Outlook"
+      },
+      "text": {
+        "ru": "15 декабря 2026 года Brookfield Asset Management выпустила обзор 2027 Investment Outlook: Where Demand Meets Opportunity, охватывающий инфраструктуру, энергетику, прямые инвестиции (private equity), недвижимость и кредит. Компания оценивает глобальную потребность в инвестициях более чем в $100 трлн до 2040 года, причём около половины нового спроса приходится на электрификацию и рост промышленности. Свой масштаб Brookfield описывает как более $1 трлн вложенных средств. Документ подан в SEC как приложение 99.1 к форме 8-K.",
+        "en": "On 15 December 2026 Brookfield Asset Management published its 2027 Investment Outlook: Where Demand Meets Opportunity, covering infrastructure, energy, private equity, real estate and credit. It puts global investment needs at more than $100 trillion by 2040, with electrification and industrial growth accounting for about half of new demand. Brookfield describes its own scale as over $1 trillion invested. The document was filed with the SEC as Exhibit 99.1 to a Form 8-K."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326008049/exh_991.htm",
+      "image": null
+    },
     {
       "date": "14.12.2026",
       "type": "announcement",

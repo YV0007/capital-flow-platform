@@ -3,7 +3,7 @@
   "name": "Berkshire Hathaway",
   "ticker": "BRK.A / BRK.B",
   "type": "true holdco",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "Berkshire оценён близко к собственной исторической норме (P/B ~1.45x против 10-летней медианы ~1.42x) при рекордном кэше $373.5 млрд и символическом buyback $235 млн — нейтральный по цене сигнал HOLD с покупкой на просадках; ключевые узлы решения — первый полный квартал Greg Abel как CEO, кэш-дрэг под падающую ставку и лучшее в peer-группе страховое ядро (combined ratio 87.1%).",
   "kpis": [
     {
@@ -2080,6 +2080,34 @@
     ]
   },
   "news": [
+    {
+      "date": "18.12.2026",
+      "type": "insider",
+      "title": {
+        "ru": "Berkshire перешагнула 10% в Delta Air Lines, докупив 3,82 млн акций",
+        "en": "Berkshire crosses 10% in Delta Air Lines after buying 3.82m shares"
+      },
+      "text": {
+        "ru": "По форме 4 (Form 4), поданной в SEC 18 декабря 2026 года, Berkshire Hathaway шестью сделками на открытом рынке 16–18 декабря приобрела 3 815 762 акции Delta Air Lines по средневзвешенным ценам от $79,3953 до $81,9691. После покупок позиция выросла до 69 607 000 акций — они держатся через дочернюю National Indemnity Company. В форме Berkshire впервые помечена как владелец более 10% (ten percent owner); это отдельное событие от позиции по итогам III квартала, раскрытой в форме 13F в ноябре.",
+        "en": "A Form 4 filed with the SEC on 18 December 2026 shows Berkshire Hathaway bought 3,815,762 Delta Air Lines shares in six open-market transactions between 16 and 18 December, at weighted-average prices ranging from $79.3953 to $81.9691. The purchases lift the position to 69,607,000 shares, held through its subsidiary National Indemnity Company. The filing flags Berkshire as a ten percent owner for the first time — a separate event from the third-quarter position disclosed in the November 13F."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/ownership.xml",
+      "image": null
+    },
+    {
+      "date": "14.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Завещание Баффета: акции Berkshire на ~$157 млрд уйдут в семейный фонд",
+        "en": "Buffett's will leaves about $157bn of Berkshire stock to a family foundation"
+      },
+      "text": {
+        "ru": "14 декабря 2026 года Associated Press изложило содержание завещания Уоррена Баффета: основная часть его акций Berkshire Hathaway — около $157 млрд — отходит новому Buffett Family Foundation, а трое его детей должны распределить эти средства до конца 2034 года. Астрид Баффет получает $100 млн и дом в Омахе, в котором он жил с 1958 года; каждому из детей завещано по $20 млн. Около двух десятков сотрудников штаб-квартиры со стажем от полугода получат не менее $100 000 каждый, Дебби Босанек — $3 млн, Марк Хэмбург — $2 млн.",
+        "en": "The Associated Press set out the contents of Warren Buffett's will on 14 December 2026: the bulk of his Berkshire Hathaway stock — about $157 billion — passes to the new Buffett Family Foundation, with his three children required to distribute it by the end of 2034. Astrid Buffett receives $100 million and the Omaha house he had lived in since 1958, and each of the children is left $20 million. Roughly two dozen headquarters employees with at least six months of service receive at least $100,000 apiece, Debbie Bosanek $3 million and Marc Hamburg $2 million."
+      },
+      "url": "https://www.kptv.com/2026/12/14/billionaire-warren-buffetts-will-sets-aside-money-all-longtime-employees-his-hq/?outputType=amp",
+      "image": null
+    },
     {
       "date": "12.12.2026",
       "type": "news",

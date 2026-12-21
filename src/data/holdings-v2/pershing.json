@@ -3,7 +3,7 @@
   "name": "Pershing Square",
   "ticker": "PSH LN / PSHD LN",
   "type": "true holdco / closed-end fund",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "Концентрированный активистский хедж-фонд Билла Экмана с бессрочным капиталом: 11 позиций, NAV $74/акц., цена $49 — устойчивый дисконт ~34%.",
   "kpis": [
     {
@@ -1933,6 +1933,48 @@
     ]
   },
   "news": [
+    {
+      "date": "21.12.2026",
+      "type": "dividend",
+      "title": {
+        "ru": "PSH выкупила 16 001 акцию по $50,13 при NAV $75,03",
+        "en": "PSH buys back 16,001 shares at $50.13 against NAV of $75.03"
+      },
+      "text": {
+        "ru": "21 декабря Pershing Square Holdings сообщила, что 18 декабря 2026 года приобрела 16 001 публичную акцию (Public Shares) по средней цене $50,13 за штуку: 12 981 акцию по линии PSH на Лондонской бирже и 3 020 — по линии PSHD. Обратный выкуп (buyback) прошёл с дисконтом около 33% к стоимости чистых активов (NAV) в $75,03 / £58,41 на 15 декабря 2026 года. После сделки в обращении остаётся 171 776 596 публичных акций, ещё 39 180 154 числятся в казначействе (treasury).",
+        "en": "On 21 December Pershing Square Holdings disclosed that it had purchased 16,001 Public Shares on 18 December 2026 at an average price of $50.13 per share — 12,981 on the PSH line in London and 3,020 on the PSHD line. The buyback was executed at a discount of roughly 33% to the NAV of $75.03 / £58.41 per public share as of 15 December 2026. Following the purchase, 171,776,596 Public Shares remain outstanding, with a further 39,180,154 held in treasury."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-announces-transactions-in-own-shares-18-december-2026/",
+      "image": null
+    },
+    {
+      "date": "17.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "NAV PSH на 15 декабря — $75,03, с начала года −11,4%",
+        "en": "PSH NAV at 15 December is $75.03, year-to-date −11.4%"
+      },
+      "text": {
+        "ru": "Еженедельная стоимость чистых активов (NAV) Pershing Square Holdings на закрытие 15 декабря 2026 года составила $75,03 / £58,41 на публичную акцию. Доходность с начала года (YTD) резко ухудшилась — до −11,4% против −6,2% неделей ранее, на 8 декабря. За неделю NAV потеряла $4,47 на акцию, то есть около 5,6%. Публикация состоялась 17 декабря 2026 года.",
+        "en": "Pershing Square Holdings reported a weekly net asset value (NAV) of $75.03 / £58.41 per public share as of the close on 15 December 2026. The year-to-date return deteriorated sharply to −11.4%, from −6.2% a week earlier at 8 December. NAV per share fell $4.47 over the week, a drop of roughly 5.6%. The reading was published on 17 December 2026."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-releases-regular-weekly-net-asset-value-and-year-to-date-return-as-of-15-december-2026/",
+      "image": null
+    },
+    {
+      "date": "15.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "Ежегодная презентация PSH для инвесторов — 10 февраля 2027 года",
+        "en": "PSH sets its annual investor presentation for 10 February 2027"
+      },
+      "text": {
+        "ru": "15 декабря 2026 года Pershing Square Holdings объявила, что проведёт ежегодную презентацию для инвесторов 10 февраля 2027 года в 15:00 GMT (10:00 EST) в Лондоне. Очное участие открыто только для действующих акционеров и держателей облигаций PSH, для остальных предусмотрена онлайн-трансляция.",
+        "en": "On 15 December 2026 Pershing Square Holdings announced it will hold its annual PSH Investor Presentation on 10 February 2027 at 15:00 GMT (10:00 EST) in London. In-person attendance is limited to existing PSH shareholders and bondholders, with a livestream available to everyone else."
+      },
+      "url": "https://pershingsquareholdings.com/pershing-square-holdings-ltd-releases-date-of-annual-london-investor-presentation-2/",
+      "image": null
+    },
     {
       "date": "11.12.2026",
       "type": "dividend",

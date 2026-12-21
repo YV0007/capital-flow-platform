@@ -3,7 +3,7 @@
   "name": "KKR & Co",
   "ticker": "KKR",
   "type": "asset manager",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "Глобальный alternative asset manager (AUM $757.9B): комиссионная база растёт (FRE +14% LTM, margin 69%), но ANI вырос лишь +5% из-за переноса монетизаций — это проблема тайминга окна выходов, не базы; акция −41% от пика, оба Co-CEO докупали на просадке.",
   "kpis": [
     {
@@ -2618,6 +2618,34 @@
     ]
   },
   "news": [
+    {
+      "date": "18.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "KKR ждёт рекордный квартал: инвестдоход превысит $2,75 млрд",
+        "en": "KKR expects a record quarter with investing earnings above $2.75bn"
+      },
+      "text": {
+        "ru": "18 декабря 2026 года KKR опубликовала обновление по монетизации за IV квартал: совокупный инвестиционный доход (Total Investing Earnings) за вычетом вознаграждений, как ожидается, превысит $2,75 млрд за квартал, завершающийся 31 декабря 2026 года. Это стало бы квартальным рекордом для компании. Основной вклад дали стратегические продажи, прежде всего выход из USI Insurance Services, а также продажи публичных пакетов, дивидендный и процентный доход и комиссии за результат от Marshall Wace. Оценка построена на данных, доступных на 17 декабря 2026 года.",
+        "en": "On 18 December 2026 KKR issued a monetization activity update for the fourth quarter: Total Investing Earnings, net of compensation, are expected to exceed $2.75 billion for the quarter ending 31 December 2026. That would represent a quarterly record for the firm. The main contributors are strategic sales, above all the sale of USI Insurance Services, together with public secondary sales, dividend and interest income, and incentive fees from Marshall Wace. The estimate is based on information available as of 17 December 2026."
+      },
+      "url": "https://media.kkr.com/news-details/?news_id=58dd7f1d-c50e-4c26-ae6f-d477de2ceda1",
+      "image": null
+    },
+    {
+      "date": "16.12.2026",
+      "type": "insider",
+      "title": {
+        "ru": "Körber выкупает бизнес Global Solutions у Infios — совместного предприятия с KKR",
+        "en": "Körber to buy the Global Solutions business from Infios, its KKR joint venture"
+      },
+      "text": {
+        "ru": "16 декабря 2026 года Körber и Infios — совместное предприятие Körber и KKR, созданное в 2022 году, — подписали обязывающее соглашение о переходе бизнеса Global Solutions под контроль Körber. Речь идёт о самостоятельных системах управления складом (WMS) и складского контроля (WCS) для высокоавтоматизированных объектов и примерно 600 сотрудниках в Европе; подразделение войдёт в Körber Business Area Supply Chain. Сделка подлежит обычным условиям закрытия и регуляторным одобрениям, включая антимонопольное. Финансовые условия не раскрываются.",
+        "en": "On 16 December 2026 Körber and Infios — the joint venture Körber formed with KKR in 2022 — signed a binding agreement transferring the Global Solutions business to Körber. It covers standalone warehouse management (WMS) and warehouse control (WCS) systems for highly automated sites, along with about 600 employees across Europe, and will sit within Körber's Business Area Supply Chain. The deal is subject to customary closing conditions and regulatory approvals, including antitrust clearance. Financial terms were not disclosed."
+      },
+      "url": "https://finviz.com/news/434018/korber-and-infios-agree-on-transition-of-global-solutions-business-sharpening-strategic-focus-for-both-companies",
+      "image": null
+    },
     {
       "date": "10.12.2026",
       "type": "news",

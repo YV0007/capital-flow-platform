@@ -3,7 +3,7 @@
   "name": "BlackRock",
   "ticker": "BLK",
   "type": "asset manager",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "BlackRock — крупнейший в мире asset manager ($13.89 трлн AUM): доход — комиссии с управляемых активов, экономику делают iShares ETF (44% base fees) и высокомаржинальные private markets после GIP/HPS/Preqin. Решение hold/add/cut держится на конверсии рекордных притоков ($744 млрд LTM) в base/performance fees при as-adjusted марже >45%; акция при этом у 52-недельного минимума и ниже исторической forward P/E.",
   "kpis": [
     {
@@ -2689,6 +2689,62 @@
     ]
   },
   "news": [
+    {
+      "date": "19.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Отток из спотовых биткоин-ETF за неделю $902,3 млн, лидирует IBIT",
+        "en": "Spot bitcoin ETFs post a $902.3m weekly outflow, led by BlackRock's IBIT"
+      },
+      "text": {
+        "ru": "За неделю, завершившуюся 18 декабря 2026 года, из американских спотовых биткоин-ETF утекло $902,3 млн — данные Farside Investors. Крупнейший отток пришёлся на фонд BlackRock iShares Bitcoin Trust (IBIT) — $433,2 млн, у Fidelity FBTC — $394,7 млн. С начала декабря совокупный отток из спотовых биткоин-ETF достиг $1,71 млрд.",
+        "en": "US spot bitcoin ETFs saw $902.3 million of outflows in the week ending 18 December 2026, according to Farside Investors data. BlackRock's iShares Bitcoin Trust (IBIT) took the largest share at $433.2 million, ahead of Fidelity's FBTC at $394.7 million. Cumulative outflows from spot bitcoin ETFs reached $1.71 billion through the first half of December."
+      },
+      "url": "https://cryptobriefing.com/spot-bitcoin-etfs-902-million-weekly-outflow/",
+      "image": null
+    },
+    {
+      "date": "17.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Азиатский фонд частного кредита BlackRock не закрыл ни одной сделки",
+        "en": "BlackRock's Asia private credit fund completes no deals in extended period"
+      },
+      "text": {
+        "ru": "Фонд BlackRock Asia Pacific Private Credit Opportunities Fund II завершил продлённый инвестиционный период в ноябре 2026 года, не закрыв ни одной новой сделки, пишет Hedgeweek со ссылкой на Bloomberg. Продление давало право разместить ещё до $135 млн; к III кварталу 2025 года фонд сделал 19 инвестиций, девять из которых были погашены. BlackRock также приостановил сбор средств в третий региональный фонд частного кредита (private credit) и свернул партнёрство с Mubadala Investment Company по Китаю и Индонезии. Теперь фонд сосредоточится на управлении имеющимся портфелем, реализации активов и возврате капитала инвесторам.",
+        "en": "BlackRock's Asia Pacific Private Credit Opportunities Fund II reached the end of its extended investment period in November 2026 without completing a single new deal, Hedgeweek reported citing Bloomberg. The extension had allowed the fund to deploy up to a further $135 million; by the third quarter of 2025 it had made 19 investments, nine of which had been repaid. BlackRock has also paused fundraising for its third regional private credit fund and ended a China and Indonesia partnership with Mubadala Investment Company. The fund will now focus on managing existing investments, realising assets and returning capital."
+      },
+      "url": "https://hedgeweek.com/news/blackrock-asia-private-credit-fund-fails-to-complete-deals-during-extended-investment-period",
+      "image": null
+    },
+    {
+      "date": "16.12.2026",
+      "type": "insider",
+      "title": {
+        "ru": "BlackRock довёл долю голосов в Lloyds Banking Group до 10,01%",
+        "en": "BlackRock raises its voting stake in Lloyds Banking Group to 10.01%"
+      },
+      "text": {
+        "ru": "16 декабря 2026 года BlackRock пересёк очередной порог раскрытия в Lloyds Banking Group: совокупная доля голосующих прав достигла 10,01% — 8,64% через акции и 1,37% через финансовые инструменты (0,06% в американских депозитарных расписках, ADR, и 1,31% в контрактах на разницу, CFD). Эмитент был уведомлён 17 декабря; общее число голосующих прав — 5 697 588 638. В предыдущем уведомлении доля составляла 5,14%: 5,043% в акциях и 0,097% в инструментах.",
+        "en": "BlackRock crossed a further disclosure threshold in Lloyds Banking Group on 16 December 2026, taking its total voting rights to 10.01% — 8.64% through shares and 1.37% through financial instruments (0.06% in American Depositary Receipts and 1.31% in contracts for difference). The issuer was notified on 17 December; the total number of voting rights is 5,697,588,638. The previous notification put the holding at 5.14%, made up of 5.043% in shares and 0.097% in instruments."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/0001160106/000165495426010666/a9964h.htm",
+      "image": null
+    },
+    {
+      "date": "15.12.2026",
+      "type": "announcement",
+      "title": {
+        "ru": "BlackRock вслед за AQR предлагает хедж-фонд с налоговой льготой",
+        "en": "BlackRock joins AQR in offering a hedge fund with an income-tax break"
+      },
+      "text": {
+        "ru": "BlackRock выводит на рынок фонд Global Equity Market Neutral Select LLC, построенный как так называемый трейдерский фонд (trader fund) и использующий свопы. Структура способна генерировать обычные убытки (ordinary losses), которыми инвестор вправе зачесть доход, полученный из других источников, и тем самым снизить подоходный налог. Этот приём популяризировала AQR Capital Management, и он уже привлёк внимание Министерства финансов США. О запуске 15 декабря 2026 года сообщило издание Bloomberg Tax.",
+        "en": "BlackRock is marketing Global Equity Market Neutral Select LLC, structured as a so-called trader fund and built around swaps. The structure can generate ordinary losses that investors may use to offset income earned elsewhere, reducing their income taxes. The benefit was popularised by AQR Capital Management and has drawn US Treasury scrutiny. Bloomberg Tax reported the launch on 15 December 2026."
+      },
+      "url": "https://news.bloombergtax.com/daily-tax-report/blackrock-joins-aqr-in-offering-hedge-fund-with-income-tax-break",
+      "image": null
+    },
     {
       "date": "14.12.2026",
       "type": "news",

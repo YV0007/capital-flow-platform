@@ -3,7 +3,7 @@
   "name": "Fairfax Financial",
   "ticker": "FFH.TO",
   "type": "true holdco",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "Канадский страховой холдинг (страхование имущества и ответственности и перестрахование) с долгосрочным портфелем value-инвестиций; 2025 — рекордный год (net earnings $4.77B, combined ratio 93.0%, BVPS $1,260.19), но акция переоценилась с дисконта к book (0.74x в 2021) до премии ~1.4–1.5x USD — основной re-rating уже позади, при key-person риске (Watsa, 75 лет) и ускорившемся buyback.",
   "kpis": [
     {
@@ -2328,6 +2328,34 @@
     }
   ],
   "news": [
+    {
+      "date": "20.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "RBI начал проверку структуры Fairfax как покупателя доли в IDBI Bank",
+        "en": "RBI begins due diligence on the Fairfax arm buying the IDBI Bank stake"
+      },
+      "text": {
+        "ru": "Резервный банк Индии (RBI) начал проверку 10955230 Canada Inc — структуры Fairfax Financial Holdings, выбранной покупателем доли в IDBI Bank. Претендент должен соответствовать критерию добросовестности и состоятельности (fit and proper) и представить дорожную карту по выполнению применимых регуляторных условий; сроков завершения проверки правительство не устанавливало. Сделка на 52 878 крор рупий предполагает покупку 60,72% акций — у государства (30,48%) и страховщика LIC (30,24%) — по 81 рупии за акцию против ориентира в 75,99 рупии. Помимо RBI требуется разрешение Антимонопольной комиссии Индии (CCI), а покупателю, возможно, придётся объявить обязательную оферту миноритариям.",
+        "en": "The Reserve Bank of India (RBI) has begun vetting 10955230 Canada Inc, the Fairfax Financial Holdings entity selected as the buyer of the stake in IDBI Bank. The bidder must satisfy the RBI's fit and proper criteria and submit a roadmap for the applicable regulatory conditions; the government has set no deadline for the review. The Rs 52,878 crore transaction covers 60.72% of the shares, from the Centre (30.48%) and the insurer LIC (30.24%), at Rs 81 a share against a benchmark price of Rs 75.99. Clearance from the Competition Commission of India is also needed, and the buyer may have to make an open offer to minority shareholders."
+      },
+      "url": "https://dailypioneer.com/business/rbi-begins-due-diligence-on-fairfax-arm-as-idbi-bank-sale-awaits-regulatory-nod",
+      "image": null
+    },
+    {
+      "date": "16.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Сделку Fairfax по IDBI Bank втянули в спор о конфликте интересов",
+        "en": "Fairfax's IDBI Bank deal is drawn into a conflict-of-interest row"
+      },
+      "text": {
+        "ru": "Al Jazeera 16 декабря 2026 года сообщила, что основатель и председатель Fairfax Financial Прем Ватса значится почётным председателем Canada India Friendship Foundation — некоммерческой организации, которая выступила спонсором и организатором митинга Нарендры Моди в Торонто. Бывший секретарь министерства финансов Индии Э. А. С. Сарма заявил: «Здесь налицо конфликт интересов», добавив, что подобная связь способна нездорово повлиять на регуляторов и ставит всю сделку под сомнение. Представитель партии «Индийский национальный конгресс» Паван Кхера утверждает, что цена продажи примерно на 11% ниже предыдущего биржевого закрытия банка. Одобренная в октябре покупка 60,72% IDBI Bank примерно за $5,59 млрд всё ещё ждёт согласования RBI и SEBI; доля государства снизится до 15%, доля LIC — до 19% против нынешних совокупных 94,72%.",
+        "en": "Al Jazeera reported on 16 December 2026 that Prem Watsa, founder and chair of Fairfax Financial, is listed as honorary chairman of the Canada India Friendship Foundation, the non-profit that sponsored and organised Narendra Modi's Toronto diaspora event. EAS Sarma, a former Indian finance ministry secretary, said there is \"a clear conflict of interest\", adding that it \"can have an unhealthy impact on the regulators\" and that such an association \"actually throw[s] the whole deal into doubt\". Congress spokesperson Pawan Khera alleged the sale price was about 11% below the bank's previous closing market price. The October-approved purchase of 60.72% of IDBI Bank for about $5.59 billion still awaits clearance from the RBI and SEBI; the government's stake would fall to 15% and LIC's to 19%, from a combined 94.72% today."
+      },
+      "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest",
+      "image": null
+    },
     {
       "date": "12.12.2026",
       "type": "news",

@@ -3,7 +3,7 @@
   "name": "SoftBank Group",
   "ticker": "9984.T · SFTBY",
   "type": "vision-fund holdco",
-  "asOf": "14.12.2026",
+  "asOf": "21.12.2026",
   "tagline": "SBG — инвестиционный холдинг, чья equity value of holdings на ~76% сосредоточена в Arm (¥19.15T, консолидирован) и Vision Fund 2 (¥17.19T, внутри доминирует OpenAI); акция торгуется с дисконтом ~49% к raw NAV/share ¥7,029, а возможный перенос OpenAI IPO на 2027 — live-катализатор, склоняющий решение к hold до прояснения сроков IPO и рефинанса $40B bridge loan.",
   "kpis": [
     {
@@ -3172,6 +3172,34 @@
     ]
   },
   "news": [
+    {
+      "date": "17.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "Акции SoftBank взлетели на 11,23% до ¥4 189 — лучший результат в Nikkei 225",
+        "en": "SoftBank shares jump 11.23% to ¥4,189, the top gainer in the Nikkei 225"
+      },
+      "text": {
+        "ru": "По итогам торгов в Токио 17 декабря 2026 года акции SoftBank Group (TYO: 9984) подорожали на 11,23%, или 423,00 пункта, закрывшись на отметке ¥4 189,00. Это лучший результат среди всех бумаг индекса Nikkei 225, который в тот день прибавил 2,93%. Рост прервал ноябрьскую серию обвалов, когда акции теряли по 14–15% за сессию.",
+        "en": "SoftBank Group (TYO: 9984) rose 11.23%, or 423.00 points, to close at ¥4,189.00 in Tokyo on 17 December 2026. That made it the single biggest gainer on the Nikkei 225, which itself added 2.93% on the day. The move breaks the November run of 14-15% single-session slides."
+      },
+      "url": "https://in.investing.com/news/stock-market-news/japan-shares-higher-at-close-of-trade-nikkei-225-up-293-5762289",
+      "image": null
+    },
+    {
+      "date": "16.12.2026",
+      "type": "news",
+      "title": {
+        "ru": "CDS на SoftBank — 605 б.п., банки сопротивляются расширению кредита OpenAI",
+        "en": "SoftBank CDS at 605bp as banks balk at expanding OpenAI's credit line"
+      },
+      "text": {
+        "ru": "16 декабря 2026 года Reuters сообщило, что OpenAI пытается расширить неиспользованную возобновляемую кредитную линию (revolving credit facility), полученную в марте и выросшую к июлю примерно до $5,2 млрд, однако часть банков выразила сомнения в участии в увеличенном кредите. В синдикат входят JPMorgan Chase, Citigroup, Goldman Sachs и Morgan Stanley, а в июльском расширении участвовал Bank of America. По данным LSEG, кредитно-дефолтные свопы (CDS) на SoftBank выросли за год на 109% и достигли в последнее время 605 базисных пунктов — против 585 б.п., зафиксированных 5 декабря.",
+        "en": "Reuters reported on 16 December 2026 that OpenAI is seeking to expand the unused revolving credit facility it secured in March, which by July had grown to approximately $5.2 billion, but that some banks have voiced concerns about joining an enlarged lending effort. The syndicate includes JPMorgan Chase, Citigroup, Goldman Sachs and Morgan Stanley, with Bank of America having joined the July expansion. According to LSEG data, SoftBank's credit default swaps (CDS) are up 109% over the past year to 605 basis points of late, against the 585bp recorded on 5 December."
+      },
+      "url": "https://kelo.com/2026/12/16/openai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say/",
+      "image": null
+    },
     {
       "date": "11.12.2026",
       "type": "news",
